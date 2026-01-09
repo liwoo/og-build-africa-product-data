@@ -1,0 +1,3 @@
+product-name: Kaufmann Saw Coping Blades 10 Piece Set
+sku: SKU:P000374
+category: Blades

@@ -1,0 +1,3 @@
+product-name: Pr Poopsie Spark Critters In Cdu
+sku: SKU:P009625
+category: Toys

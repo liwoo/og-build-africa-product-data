@@ -1,0 +1,3 @@
+product-name: Tork Craft Bar Clamp Aluminium 1200mm
+sku: SKU:P014121
+category: Hand Tools

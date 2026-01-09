@@ -1,0 +1,3 @@
+product-name: Bimbox Friends From The Jungle
+sku: SKU:P021676
+category: Toys

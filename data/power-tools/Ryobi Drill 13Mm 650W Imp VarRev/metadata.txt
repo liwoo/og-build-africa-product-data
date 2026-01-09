@@ -1,0 +1,3 @@
+product-name: Ryobi Drill 13Mm 650W Imp Var/Rev
+sku: SKU:P026616
+category: Power Tools

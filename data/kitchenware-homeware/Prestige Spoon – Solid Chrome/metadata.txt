@@ -1,0 +1,3 @@
+product-name: Prestige Spoon – Solid Chrome
+sku: SKU:P016510
+category: Homeware

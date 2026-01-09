@@ -1,0 +1,3 @@
+product-name: Lego Seaside Police and Fire Mission 60308
+sku: SKU:P021356
+category: Toys

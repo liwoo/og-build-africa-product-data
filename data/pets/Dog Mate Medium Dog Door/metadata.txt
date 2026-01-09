@@ -1,0 +1,3 @@
+product-name: Dog Mate Medium Dog Door
+sku: SKU:P018560
+category: Pets

@@ -1,0 +1,3 @@
+product-name: Prestige Nylon Spagehtti Spoon
+sku: SKU:P009532
+category: Hand Tools

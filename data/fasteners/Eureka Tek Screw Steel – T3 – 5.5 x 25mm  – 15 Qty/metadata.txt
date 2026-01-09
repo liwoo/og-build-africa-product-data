@@ -1,0 +1,3 @@
+product-name: Eureka Tek Screw Steel – T3 – 5.5 x 25mm  – 15 Qty
+sku: SKU:P005718
+category: Fasteners

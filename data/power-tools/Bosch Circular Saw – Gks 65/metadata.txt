@@ -1,0 +1,3 @@
+product-name: Bosch Circular Saw – Gks 65
+sku: SKU:P015733
+category: Power Tools

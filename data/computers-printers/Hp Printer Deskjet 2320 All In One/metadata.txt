@@ -1,0 +1,3 @@
+product-name: Hp Printer Deskjet 2320 All In One
+sku: SKU:P021819
+category: Computers & Printers

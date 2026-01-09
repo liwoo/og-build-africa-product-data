@@ -1,0 +1,3 @@
+product-name: Bosch Multi Detector – gms 120
+sku: SKU:P015684
+category: Power Tools

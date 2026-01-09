@@ -1,0 +1,3 @@
+product-name: Kodak LED Bulb Golf E14 6W Warm Glow
+sku: SKU:P022629
+category: Electricals

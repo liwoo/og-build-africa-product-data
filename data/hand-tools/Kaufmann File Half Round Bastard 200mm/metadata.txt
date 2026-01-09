@@ -1,0 +1,3 @@
+product-name: Kaufmann File Half Round Bastard 200mm
+sku: SKU:P000287
+category: Hand Tools

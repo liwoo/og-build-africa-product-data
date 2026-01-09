@@ -1,0 +1,3 @@
+product-name: Handymans Caustic Soda 500g Tub
+sku: SKU:P007254
+category: Paint

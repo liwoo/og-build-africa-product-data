@@ -1,0 +1,3 @@
+product-name: Mutton Cloth 100g Clean x Packing
+sku: SKU:P023062
+category: Automotives

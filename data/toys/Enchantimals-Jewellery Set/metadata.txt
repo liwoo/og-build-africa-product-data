@@ -1,0 +1,3 @@
+product-name: Enchantimals-Jewellery Set
+sku: SKU:P021628
+category: Toys

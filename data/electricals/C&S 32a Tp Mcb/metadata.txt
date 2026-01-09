@@ -1,0 +1,3 @@
+product-name: C&S 32a Tp Mcb
+sku: SKU:P002637
+category: Electricals

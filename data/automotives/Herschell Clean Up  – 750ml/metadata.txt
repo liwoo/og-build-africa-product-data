@@ -1,0 +1,3 @@
+product-name: Herschell Clean Up  – 750ml
+sku: SKU:P013314
+category: Automotives

@@ -1,0 +1,3 @@
+product-name: Fortknox Padlock & Shcl S/Brs 30mm Q:1
+sku: SKU:P020394
+category: Ironmongery

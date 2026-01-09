@@ -1,0 +1,3 @@
+product-name: Kaufmann Trowel Inside Corner Cove 150mm
+sku: SKU:P000504
+category: Hand Tools

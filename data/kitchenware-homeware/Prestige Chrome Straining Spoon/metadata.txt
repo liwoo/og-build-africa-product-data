@@ -1,0 +1,3 @@
+product-name: Prestige Chrome Straining Spoon
+sku: SKU:P009570
+category: Homeware

@@ -1,0 +1,3 @@
+product-name: Addis general surface refill 225mm
+sku: SKU:P013875
+category: Paint

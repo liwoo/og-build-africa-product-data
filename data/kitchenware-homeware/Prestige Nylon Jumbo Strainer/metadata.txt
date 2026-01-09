@@ -1,0 +1,3 @@
+product-name: Prestige Nylon Jumbo Strainer
+sku: SKU:P009526
+category: Homeware

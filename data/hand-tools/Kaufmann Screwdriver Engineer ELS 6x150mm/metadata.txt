@@ -1,0 +1,3 @@
+product-name: Kaufmann Screwdriver Engineer E/L/S 6x150mm
+sku: SKU:P000380
+category: Hand Tools

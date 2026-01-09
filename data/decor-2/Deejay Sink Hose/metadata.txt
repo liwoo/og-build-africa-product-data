@@ -1,0 +1,3 @@
+product-name: Deejay Sink Hose
+sku: SKU:P002226
+category: Décor

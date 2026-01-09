@@ -1,0 +1,3 @@
+product-name: DBLD Headphones BT Inner Ear Black DD-HI2015BTB
+sku: SKU:P008959
+category: Headphones

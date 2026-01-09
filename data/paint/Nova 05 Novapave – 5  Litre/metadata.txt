@@ -1,0 +1,3 @@
+product-name: Nova 05 Novapave – 5  Litre
+sku: SKU:P009759
+category: Paint

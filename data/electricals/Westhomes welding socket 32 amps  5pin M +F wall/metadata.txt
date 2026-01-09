@@ -1,0 +1,3 @@
+product-name: Westhomes welding socket 32 amps  5pin M +F wall
+sku: SKU:P004363
+category: Electricals

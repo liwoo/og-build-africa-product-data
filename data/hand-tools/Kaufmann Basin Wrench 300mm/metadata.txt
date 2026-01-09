@@ -1,0 +1,3 @@
+product-name: Kaufmann Basin Wrench 300mm
+sku: SKU:P000250
+category: Hand Tools

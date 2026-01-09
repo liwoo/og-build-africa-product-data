@@ -1,0 +1,3 @@
+product-name: seagate hdd external drive 1tb
+sku: SKU:P023130
+category: Computers & Printers

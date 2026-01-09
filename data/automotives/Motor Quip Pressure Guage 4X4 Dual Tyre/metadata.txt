@@ -1,0 +1,3 @@
+product-name: Motor Quip Pressure Guage 4X4 Dual Tyre
+sku: SKU:P008107
+category: Automotives

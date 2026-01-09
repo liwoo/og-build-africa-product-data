@@ -1,0 +1,3 @@
+product-name: Kaufmann Socket 1/2 Inch Drive 8mm
+sku: SKU:P000431
+category: Hand Tools

@@ -1,0 +1,3 @@
+product-name: Infini Fun Sensory Cube
+sku: SKU:P021644
+category: Toys

@@ -1,0 +1,3 @@
+product-name: Lego Nintendo Entertainment System 71374
+sku: SKU:P021358
+category: Toys

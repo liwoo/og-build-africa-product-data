@@ -1,0 +1,3 @@
+product-name: Bavaria Electric Drill – Bed 500E
+sku: SKU:P017142
+category: Power Tools

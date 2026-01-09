@@ -1,0 +1,3 @@
+product-name: Eurolux Disc Grande Elegance 6LT Chandelier
+sku: SKU:P026495
+category: Lights

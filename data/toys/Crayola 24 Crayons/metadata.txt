@@ -1,0 +1,3 @@
+product-name: Crayola 24 Crayons
+sku: SKU:P008700
+category: Toys

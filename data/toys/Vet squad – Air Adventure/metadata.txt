@@ -1,0 +1,3 @@
+product-name: Vet squad – Air Adventure
+sku: SKU:P021407
+category: Toys

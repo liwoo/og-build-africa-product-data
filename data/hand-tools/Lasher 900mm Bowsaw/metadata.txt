@@ -1,0 +1,3 @@
+product-name: Lasher 900mm Bowsaw
+sku: SKU:P021239
+category: Hand Tools

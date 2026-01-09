@@ -1,0 +1,3 @@
+product-name: Kaufmann Pressure Sprayer 5l
+sku: SKU:P000353
+category: Hand Tools

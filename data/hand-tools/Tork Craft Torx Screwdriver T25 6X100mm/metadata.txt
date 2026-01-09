@@ -1,0 +1,3 @@
+product-name: Tork Craft Torx Screwdriver T25 6X100mm
+sku: SKU:P014883
+category: Hand Tools

@@ -1,0 +1,3 @@
+product-name: Addis perforated wipes on a roll
+sku: SKU:P013905
+category: Kitchenware

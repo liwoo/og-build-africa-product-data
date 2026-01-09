@@ -1,0 +1,3 @@
+product-name: Handymans Methylated Spirits 5l
+sku: SKU:P007270
+category: Paint

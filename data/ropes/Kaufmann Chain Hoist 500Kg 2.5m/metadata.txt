@@ -1,0 +1,3 @@
+product-name: Kaufmann Chain Hoist 500Kg 2.5m
+sku: SKU:P000268
+category: Ropes & Chains

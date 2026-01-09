@@ -1,0 +1,3 @@
+product-name: Bosch Portable Planner-GH0700
+sku: SKU:P011441
+category: Power Tools

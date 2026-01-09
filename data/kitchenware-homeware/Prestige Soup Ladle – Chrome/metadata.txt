@@ -1,0 +1,3 @@
+product-name: Prestige Soup Ladle – Chrome
+sku: SKU:P009512
+category: Homeware

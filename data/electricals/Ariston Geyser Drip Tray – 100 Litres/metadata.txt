@@ -1,0 +1,3 @@
+product-name: Ariston Geyser Drip Tray – 100 Litres
+sku: SKU:P001127
+category: Electricals

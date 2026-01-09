@@ -1,0 +1,3 @@
+product-name: Kaufmann G Clamp L/D 75m
+sku: SKU:P000297
+category: Hand Tools

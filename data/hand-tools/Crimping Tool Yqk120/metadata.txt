@@ -1,0 +1,3 @@
+product-name: Crimping Tool Yqk120
+sku: SKU:P003260
+category: Hand Tools

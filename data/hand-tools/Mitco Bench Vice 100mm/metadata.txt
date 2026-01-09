@@ -1,0 +1,3 @@
+product-name: Mitco Bench Vice 100mm
+sku: SKU:P020762
+category: Hand Tools

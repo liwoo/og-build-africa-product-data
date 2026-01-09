@@ -1,0 +1,3 @@
+product-name: Upper Edge Polystyrene Medallion # R16
+sku: SKU:P011600
+category: Others

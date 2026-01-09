@@ -1,0 +1,3 @@
+product-name: Bannett Read Juicer Cold Press BRJ2001
+sku: SKU:P013376
+category: Kitchenware

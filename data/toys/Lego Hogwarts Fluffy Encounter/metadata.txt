@@ -1,0 +1,3 @@
+product-name: Lego Hogwarts Fluffy Encounter
+sku: SKU:P021373
+category: Toys

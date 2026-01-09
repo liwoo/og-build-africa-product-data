@@ -1,0 +1,3 @@
+product-name: Tork Craft Spade Bit Pro Series  8mmx400mm
+sku: SKU:P014984
+category: Drill & Bits

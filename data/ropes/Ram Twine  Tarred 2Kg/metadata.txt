@@ -1,0 +1,3 @@
+product-name: Ram Twine  Tarred 2Kg
+sku: SKU:P000714
+category: Ropes & Chains

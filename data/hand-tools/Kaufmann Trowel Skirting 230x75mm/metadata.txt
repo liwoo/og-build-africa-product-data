@@ -1,0 +1,3 @@
+product-name: Kaufmann Trowel Skirting 230x75mm
+sku: SKU:P000516
+category: Hand Tools

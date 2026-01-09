@@ -1,0 +1,3 @@
+product-name: Addis cub pain br 38mm
+sku: SKU:P013840
+category: Paint

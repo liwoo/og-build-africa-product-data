@@ -1,0 +1,3 @@
+product-name: Sign Abs Eye Protection 190X190mm
+sku: SKU:P006845
+category: Safety

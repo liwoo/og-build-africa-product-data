@@ -1,0 +1,3 @@
+product-name: Hot Wheels Tb Infinity Loop
+sku: SKU:P021601
+category: Toys

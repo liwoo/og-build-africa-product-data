@@ -1,0 +1,3 @@
+product-name: Bosch Laser Measurer – Glm 20
+sku: SKU:P015678
+category: Power Tools

@@ -1,0 +1,3 @@
+product-name: Crayola 8 Crayons
+sku: SKU:P008703
+category: Stationery

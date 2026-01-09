@@ -1,0 +1,3 @@
+product-name: Megamaster 750 Sizzler Braai – Buit In
+sku: SKU:P025563
+category: Braai

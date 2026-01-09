@@ -1,0 +1,3 @@
+product-name: Academy Paint Brush Ebony  38mm
+sku: SKU:P018884
+category: Paint

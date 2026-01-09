@@ -1,0 +1,3 @@
+product-name: Prestige Stainless Steel Spaghetti Spoon
+sku: SKU:P009547
+category: Homeware

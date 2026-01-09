@@ -1,0 +1,3 @@
+product-name: Prestige Meat Thermometer
+sku: SKU:P009521
+category: Homeware

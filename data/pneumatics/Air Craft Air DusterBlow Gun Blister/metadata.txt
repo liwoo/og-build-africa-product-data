@@ -1,0 +1,3 @@
+product-name: Air Craft Air Duster/Blow Gun Blister
+sku: SKU:P014083
+category: Pneumatics

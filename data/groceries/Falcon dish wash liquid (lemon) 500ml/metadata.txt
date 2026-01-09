@@ -1,0 +1,3 @@
+product-name: Falcon dish wash liquid (lemon) 500ml
+sku: SKU:P023933
+category: Groceries

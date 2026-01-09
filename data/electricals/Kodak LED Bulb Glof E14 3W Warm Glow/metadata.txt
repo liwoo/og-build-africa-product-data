@@ -1,0 +1,3 @@
+product-name: Kodak LED Bulb Glof E14 3W Warm Glow
+sku: SKU:P022627
+category: Electricals

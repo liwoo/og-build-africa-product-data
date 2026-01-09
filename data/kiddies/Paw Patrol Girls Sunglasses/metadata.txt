@@ -1,0 +1,3 @@
+product-name: Paw Patrol Girls Sunglasses
+sku: SKU:P002028
+category: Toys

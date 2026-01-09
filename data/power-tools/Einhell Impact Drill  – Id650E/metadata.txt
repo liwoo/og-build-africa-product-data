@@ -1,0 +1,3 @@
+product-name: Einhell Impact Drill  – Id650E
+sku: SKU:P017782
+category: Power Tools

@@ -1,0 +1,3 @@
+product-name: Goldair Fan/Heater – GFH-2000A
+sku: SKU:P008973
+category: Fans & Heaters

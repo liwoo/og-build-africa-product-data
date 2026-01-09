@@ -1,0 +1,3 @@
+product-name: Kodak LED Bulb Candle B15 6W Warm Glow
+sku: SKU:P022610
+category: Electricals

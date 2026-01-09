@@ -1,0 +1,3 @@
+product-name: Handymans Bio Wash 750ml
+sku: SKU:P007243
+category: Paint

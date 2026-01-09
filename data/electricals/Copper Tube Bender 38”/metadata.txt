@@ -1,0 +1,3 @@
+product-name: Copper Tube Bender 3/8”
+sku: SKU:P003244
+category: Electricals

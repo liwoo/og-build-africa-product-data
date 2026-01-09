@@ -1,0 +1,3 @@
+product-name: Herschell  Machining Fluid  Spray -300ml
+sku: SKU:P013327
+category: Automotives

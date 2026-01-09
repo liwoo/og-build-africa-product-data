@@ -1,0 +1,3 @@
+product-name: Eureka Drywall Plug – Zinc – 1Fin – 40mm – 10 Qty
+sku: SKU:P004995
+category: Fasteners

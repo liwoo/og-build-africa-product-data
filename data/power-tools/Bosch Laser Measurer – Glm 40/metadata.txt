@@ -1,0 +1,3 @@
+product-name: Bosch Laser Measurer – Glm 40
+sku: SKU:P015681
+category: Power Tools

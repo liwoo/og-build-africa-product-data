@@ -1,0 +1,3 @@
+product-name: Nova/Ampco welding socket 40 amps  C/W plug
+sku: SKU:P004364
+category: Welding

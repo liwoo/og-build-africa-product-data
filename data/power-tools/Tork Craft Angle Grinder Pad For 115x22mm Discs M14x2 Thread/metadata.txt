@@ -1,0 +1,3 @@
+product-name: Tork Craft Angle Grinder Pad For 115x22mm Discs M14x2 Thread
+sku: SKU:P014090
+category: Power Tools

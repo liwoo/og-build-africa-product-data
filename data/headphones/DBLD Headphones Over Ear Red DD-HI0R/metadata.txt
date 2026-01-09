@@ -1,0 +1,3 @@
+product-name: DBLD Headphones Over Ear Red DD-HI0R
+sku: SKU:P008961
+category: Headphones

@@ -1,0 +1,3 @@
+product-name: Lion Plastic Bin Grey
+sku: SKU:P016481
+category: Homeware

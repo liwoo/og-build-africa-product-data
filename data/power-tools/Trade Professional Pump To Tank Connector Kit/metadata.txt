@@ -1,0 +1,3 @@
+product-name: Trade Professional Pump To Tank Connector Kit
+sku: SKU:P008047
+category: Power Tools

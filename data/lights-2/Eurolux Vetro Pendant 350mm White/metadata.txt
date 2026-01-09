@@ -1,0 +1,3 @@
+product-name: Eurolux Vetro Pendant 350mm White
+sku: SKU:P022892
+category: Lights

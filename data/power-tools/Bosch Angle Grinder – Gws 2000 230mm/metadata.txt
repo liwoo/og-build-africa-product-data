@@ -1,0 +1,3 @@
+product-name: Bosch Angle Grinder – Gws 2000 230mm
+sku: SKU:P015699
+category: Power Tools

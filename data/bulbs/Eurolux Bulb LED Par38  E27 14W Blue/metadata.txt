@@ -1,0 +1,3 @@
+product-name: Eurolux Bulb LED Par38  E27 14W Blue
+sku: SKU:P022169
+category: Electricals

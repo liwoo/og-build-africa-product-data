@@ -1,0 +1,3 @@
+product-name: Tork Craft Nutsetter 3/8 x 65mm Carded
+sku: SKU:P014599
+category: Fasteners

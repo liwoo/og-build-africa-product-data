@@ -1,0 +1,3 @@
+product-name: Kaufmann Club Hammer Wd/Handle 1.1Kg
+sku: SKU:P000280
+category: Hand Tools

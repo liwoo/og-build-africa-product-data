@@ -1,0 +1,3 @@
+product-name: Hot Wheels – Minions Character
+sku: SKU:P021600
+category: Toys

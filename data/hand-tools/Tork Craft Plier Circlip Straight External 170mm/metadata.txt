@@ -1,0 +1,3 @@
+product-name: Tork Craft Plier Circlip Straight External 170mm
+sku: SKU:P014642
+category: Hand Tools

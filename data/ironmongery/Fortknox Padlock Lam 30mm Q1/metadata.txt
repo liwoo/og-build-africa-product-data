@@ -1,0 +1,3 @@
+product-name: Fortknox Padlock Lam 30mm Q:1
+sku: SKU:P020386
+category: Ironmongery

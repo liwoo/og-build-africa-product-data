@@ -1,0 +1,3 @@
+product-name: C&S Motor Protection Breaker 2.5-4.0amps  Tcms-32S4
+sku: SKU:P002806
+category: Electricals

@@ -1,0 +1,3 @@
+product-name: D-Tech Diamond Blade Continuous Rim 230 X 22.23mm Tile
+sku: SKU:P014264
+category: Blades

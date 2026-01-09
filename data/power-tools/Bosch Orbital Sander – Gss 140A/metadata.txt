@@ -1,0 +1,3 @@
+product-name: Bosch Orbital Sander – Gss 140A
+sku: SKU:P015727
+category: Power Tools

@@ -1,0 +1,3 @@
+product-name: Mackie Padlock Combination 48mm
+sku: SKU:P007172
+category: Ironmongery

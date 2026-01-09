@@ -1,0 +1,3 @@
+product-name: Eurolux  Downlight LED Round Panel 18W White
+sku: SKU:P022105
+category: Lights

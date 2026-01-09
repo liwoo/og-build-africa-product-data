@@ -1,0 +1,3 @@
+product-name: Kaufmann Ball Pein Hammer Poly Handle 450g
+sku: SKU:P000242
+category: Hand Tools

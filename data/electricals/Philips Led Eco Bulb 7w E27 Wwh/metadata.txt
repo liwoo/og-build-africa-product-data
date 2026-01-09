@@ -1,0 +1,3 @@
+product-name: Philips Led Eco Bulb 7w E27 Wwh
+sku: SKU:P023180
+category: Electricals

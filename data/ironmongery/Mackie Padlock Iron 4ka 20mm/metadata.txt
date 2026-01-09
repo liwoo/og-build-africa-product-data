@@ -1,0 +1,3 @@
+product-name: Mackie Padlock Iron 4k/a 20mm
+sku: SKU:P007180
+category: Ironmongery

@@ -1,0 +1,3 @@
+product-name: Duram Flexiwall Deep Base 5L
+sku: SKU:P018069
+category: Paint

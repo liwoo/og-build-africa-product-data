@@ -1,0 +1,3 @@
+product-name: Kaufmann Bolt Cutter Jaws 750mm
+sku: SKU:P000258
+category: Hand Tools

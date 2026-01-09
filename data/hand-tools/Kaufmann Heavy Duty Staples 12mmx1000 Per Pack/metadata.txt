@@ -1,0 +1,3 @@
+product-name: Kaufmann Heavy Duty Staples 12mmx1000 Per Pack
+sku: SKU:P000299
+category: Hand Tools

@@ -1,0 +1,3 @@
+product-name: Duram Classic Matt White 5L
+sku: SKU:P017995
+category: Paint

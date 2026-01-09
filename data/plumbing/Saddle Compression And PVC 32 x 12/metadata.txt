@@ -1,0 +1,3 @@
+product-name: Saddle Compression And PVC 32 x 1/2
+sku: SKU:P017226
+category: Plumbing

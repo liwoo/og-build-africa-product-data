@@ -1,0 +1,3 @@
+product-name: Glad Bake Paper (5m x 300mm)
+sku: SKU:P020956
+category: Groceries

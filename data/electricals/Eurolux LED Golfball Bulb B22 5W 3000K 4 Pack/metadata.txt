@@ -1,0 +1,3 @@
+product-name: Eurolux LED Golfball Bulb B22 5W 3000K 4 Pack
+sku: SKU:P022138
+category: Electricals

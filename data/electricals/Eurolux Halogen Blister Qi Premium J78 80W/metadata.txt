@@ -1,0 +1,3 @@
+product-name: Eurolux Halogen Blister Qi Premium J78 80W
+sku: SKU:P022148
+category: Electricals

@@ -1,0 +1,3 @@
+product-name: Eurolux Downligt Straight Twist T 80Mm Chrome
+sku: SKU:P022101
+category: Lights

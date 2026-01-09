@@ -1,0 +1,3 @@
+product-name: Tork Craft Stainless Steel Ruler 300 x 25 x 1.0mm
+sku: SKU:P014998
+category: Hand Tools

@@ -1,0 +1,3 @@
+product-name: Prestige Basting Silicone Brush
+sku: SKU:P009550
+category: Homeware

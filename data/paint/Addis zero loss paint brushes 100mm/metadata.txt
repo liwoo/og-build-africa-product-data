@@ -1,0 +1,3 @@
+product-name: Addis zero loss paint brushes 100mm
+sku: SKU:P013989
+category: Paint

@@ -1,0 +1,3 @@
+product-name: Tork Craft Plier Circlip Bent External 170mm
+sku: SKU:P014640
+category: Hand Tools

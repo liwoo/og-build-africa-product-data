@@ -1,0 +1,3 @@
+product-name: Bosch Jigsaw Cordless Solo – Gst 18V-Li
+sku: SKU:P015665
+category: Power Tools

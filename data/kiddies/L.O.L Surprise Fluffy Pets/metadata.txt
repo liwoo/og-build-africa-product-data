@@ -1,0 +1,3 @@
+product-name: L.O.L Surprise Fluffy Pets
+sku: SKU:P009605
+category: Toys

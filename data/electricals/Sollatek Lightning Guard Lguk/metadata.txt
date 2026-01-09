@@ -1,0 +1,3 @@
+product-name: Sollatek Lightning Guard Lguk
+sku: SKU:P004165
+category: Electricals

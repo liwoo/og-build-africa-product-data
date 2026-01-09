@@ -1,0 +1,3 @@
+product-name: Prestige Arch Peeler
+sku: SKU:P016508
+category: Homeware

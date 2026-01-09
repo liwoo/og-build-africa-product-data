@@ -1,0 +1,3 @@
+product-name: Crayola 12 Coloured Pencils
+sku: SKU:P008695
+category: Toys

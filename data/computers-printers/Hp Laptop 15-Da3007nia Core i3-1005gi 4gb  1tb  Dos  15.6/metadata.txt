@@ -1,0 +1,3 @@
+product-name: Hp Laptop 15-Da3007nia Core i3-1005gi/ 4gb / 1tb / Dos / 15.6
+sku: SKU:P021824
+category: Computers & Printers

@@ -1,0 +1,3 @@
+product-name: La Jcb Mighty Moverz Excavator
+sku: SKU:P021646
+category: Toys

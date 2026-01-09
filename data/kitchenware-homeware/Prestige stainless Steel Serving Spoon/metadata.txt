@@ -1,0 +1,3 @@
+product-name: Prestige stainless Steel Serving Spoon
+sku: SKU:P009544
+category: Homeware

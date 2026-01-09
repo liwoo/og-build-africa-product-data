@@ -1,0 +1,3 @@
+product-name: Tork Craft Side/Diagonal Cutter 160mm
+sku: SKU:P014955
+category: Hand Tools

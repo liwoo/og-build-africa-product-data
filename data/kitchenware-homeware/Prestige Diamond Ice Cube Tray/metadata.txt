@@ -1,0 +1,3 @@
+product-name: Prestige Diamond Ice Cube Tray
+sku: SKU:P009492
+category: Homeware

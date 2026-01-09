@@ -1,0 +1,3 @@
+product-name: Wynn’S No. 5 Spray 375ml
+sku: SKU:P015338
+category: Automotives

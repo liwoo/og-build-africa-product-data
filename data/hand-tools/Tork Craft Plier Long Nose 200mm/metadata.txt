@@ -1,0 +1,3 @@
+product-name: Tork Craft Plier Long Nose 200mm
+sku: SKU:P014650
+category: Hand Tools

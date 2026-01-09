@@ -1,0 +1,3 @@
+product-name: Handymans Waxol Wood Pres 1l
+sku: SKU:P007293
+category: Paint

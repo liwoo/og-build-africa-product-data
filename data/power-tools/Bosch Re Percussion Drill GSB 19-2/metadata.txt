@@ -1,0 +1,3 @@
+product-name: Bosch Re Percussion Drill GSB 19-2
+sku: SKU:P023210
+category: Power Tools

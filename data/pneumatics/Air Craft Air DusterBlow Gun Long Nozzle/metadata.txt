@@ -1,0 +1,3 @@
+product-name: Air Craft Air Duster/Blow Gun Long Nozzle
+sku: SKU:P014084
+category: Pneumatics

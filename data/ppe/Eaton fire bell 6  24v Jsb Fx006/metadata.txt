@@ -1,0 +1,3 @@
+product-name: Eaton fire bell 6 / 24v Jsb Fx006
+sku: SKU:P003379
+category: Safety

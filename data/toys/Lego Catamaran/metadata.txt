@@ -1,0 +1,3 @@
+product-name: Lego Catamaran
+sku: SKU:P001758
+category: Toys

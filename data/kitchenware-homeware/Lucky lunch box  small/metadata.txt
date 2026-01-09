@@ -1,0 +1,3 @@
+product-name: Lucky lunch box  small
+sku: SKU:P001702
+category: Homeware

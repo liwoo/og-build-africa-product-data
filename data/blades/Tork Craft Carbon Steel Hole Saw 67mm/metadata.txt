@@ -1,0 +1,3 @@
+product-name: Tork Craft Carbon Steel Hole Saw 67mm
+sku: SKU:P014161
+category: Blades

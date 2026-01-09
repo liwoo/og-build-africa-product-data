@@ -1,0 +1,3 @@
+product-name: Duram Flexiwall Clear Base 5L
+sku: SKU:P018072
+category: Paint

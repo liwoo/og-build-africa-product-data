@@ -1,0 +1,3 @@
+product-name: Crayola Chalk & Duster Set
+sku: SKU:P008706
+category: Stationery

@@ -1,0 +1,3 @@
+product-name: Toy Story Friction Car Buzz
+sku: SKU:P021665
+category: Toys

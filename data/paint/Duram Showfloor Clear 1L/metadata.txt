@@ -1,0 +1,3 @@
+product-name: Duram Showfloor Clear 1L
+sku: SKU:P018299
+category: Paint

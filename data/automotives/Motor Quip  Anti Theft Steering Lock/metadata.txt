@@ -1,0 +1,3 @@
+product-name: Motor Quip  Anti Theft Steering Lock
+sku: SKU:P008259
+category: Automotives

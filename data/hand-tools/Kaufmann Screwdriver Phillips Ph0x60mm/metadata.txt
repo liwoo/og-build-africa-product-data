@@ -1,0 +1,3 @@
+product-name: Kaufmann Screwdriver Phillips Ph0x60mm
+sku: SKU:P000388
+category: Hand Tools

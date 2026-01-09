@@ -1,0 +1,3 @@
+product-name: Maksal Copper Pipe – Class 0 15mm – 5.5M P/L
+sku: SKU:P020754
+category: Pneumatics

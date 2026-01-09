@@ -1,0 +1,3 @@
+product-name: Copper Tube Bender 5/8”
+sku: SKU:P003245
+category: Electricals

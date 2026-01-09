@@ -1,0 +1,3 @@
+product-name: Phillips Flourescent Fitting 4Ft Single
+sku: SKU:P003407
+category: Electricals

@@ -1,0 +1,3 @@
+product-name: Lm Desk – Dsk001
+sku: SKU:P016334
+category: Furniture

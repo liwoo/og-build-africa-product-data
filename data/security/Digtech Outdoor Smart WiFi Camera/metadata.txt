@@ -1,0 +1,3 @@
+product-name: Digtech Outdoor Smart WiFi Camera
+sku: SKU:P020224
+category: Security

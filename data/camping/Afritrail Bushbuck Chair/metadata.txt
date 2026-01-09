@@ -1,0 +1,3 @@
+product-name: Afritrail Bushbuck Chair
+sku: SKU:P012480
+category: Outdoor & Gardening

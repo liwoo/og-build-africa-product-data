@@ -1,0 +1,3 @@
+product-name: Lego Rescue Hovercraft 42120 Technic
+sku: SKU:P021340
+category: Toys

@@ -1,0 +1,3 @@
+product-name: Alva Braai Fork
+sku: SKU:P013086
+category: Camping

@@ -1,0 +1,3 @@
+product-name: Toy Story Puzzle Palz
+sku: SKU:P021653
+category: Toys

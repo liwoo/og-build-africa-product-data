@@ -1,0 +1,3 @@
+product-name: Kaufmann Chain Hoist 2000Kg 3m
+sku: SKU:P000265
+category: Ropes & Chains

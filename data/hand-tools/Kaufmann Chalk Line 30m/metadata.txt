@@ -1,0 +1,3 @@
+product-name: Kaufmann Chalk Line 30m
+sku: SKU:P000269
+category: Hand Tools

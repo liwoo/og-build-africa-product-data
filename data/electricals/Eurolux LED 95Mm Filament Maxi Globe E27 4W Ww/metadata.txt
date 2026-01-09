@@ -1,0 +1,3 @@
+product-name: Eurolux LED 95Mm Filament Maxi Globe E27 4W Ww
+sku: SKU:P022167
+category: Electricals

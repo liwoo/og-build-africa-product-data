@@ -1,0 +1,3 @@
+product-name: Duplo Farm Animal Care
+sku: SKU:P021318
+category: Toys

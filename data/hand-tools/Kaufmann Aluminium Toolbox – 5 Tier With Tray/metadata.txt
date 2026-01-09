@@ -1,0 +1,3 @@
+product-name: Kaufmann Aluminium Toolbox – 5 Tier With Tray
+sku: SKU:P000236
+category: Hand Tools

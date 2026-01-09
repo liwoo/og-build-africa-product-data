@@ -1,0 +1,3 @@
+product-name: Duram Roofkote Biscuit 5L
+sku: SKU:P018356
+category: Paint

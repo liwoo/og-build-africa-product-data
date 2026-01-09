@@ -1,0 +1,3 @@
+product-name: Einhell Tile Cutting Machine -Tc618
+sku: SKU:P017794
+category: Power Tools

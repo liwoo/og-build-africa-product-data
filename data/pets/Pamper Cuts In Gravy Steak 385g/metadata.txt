@@ -1,0 +1,3 @@
+product-name: Pamper Cuts In Gravy Steak 385g
+sku: SKU:P019814
+category: Pets

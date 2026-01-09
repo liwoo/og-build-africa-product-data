@@ -1,0 +1,3 @@
+product-name: Kaufmann Carpenter Pencil 5 Pce Set
+sku: SKU:P000262
+category: Hand Tools

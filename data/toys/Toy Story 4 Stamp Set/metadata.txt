@@ -1,0 +1,3 @@
+product-name: Toy Story 4 Stamp Set
+sku: SKU:P021663
+category: Toys

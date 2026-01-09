@@ -1,0 +1,3 @@
+product-name: Addis Builders Bucket
+sku: SKU:P013812
+category: Paint

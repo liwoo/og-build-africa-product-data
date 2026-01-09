@@ -1,0 +1,3 @@
+product-name: D-Tech Diamond Blade Segmented Std. 230 X 22.23mm
+sku: SKU:P014266
+category: Blades

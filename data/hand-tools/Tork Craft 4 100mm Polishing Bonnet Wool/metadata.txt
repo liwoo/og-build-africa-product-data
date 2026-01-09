@@ -1,0 +1,3 @@
+product-name: Tork Craft 4 100mm Polishing Bonnet Wool
+sku: SKU:P014073
+category: Hand Tools

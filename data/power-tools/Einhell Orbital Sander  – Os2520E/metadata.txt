@@ -1,0 +1,3 @@
+product-name: Einhell Orbital Sander  – Os2520E
+sku: SKU:P017789
+category: Power Tools

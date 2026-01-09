@@ -1,0 +1,3 @@
+product-name: Den Braven Half Barrel HKK 12 310
+sku: SKU:P002277
+category: Sealant

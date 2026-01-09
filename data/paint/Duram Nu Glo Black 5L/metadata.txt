@@ -1,0 +1,3 @@
+product-name: Duram Nu Glo Black 5L
+sku: SKU:P018156
+category: Paint

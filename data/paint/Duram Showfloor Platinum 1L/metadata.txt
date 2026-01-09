@@ -1,0 +1,3 @@
+product-name: Duram Showfloor Platinum 1L
+sku: SKU:P018291
+category: Paint

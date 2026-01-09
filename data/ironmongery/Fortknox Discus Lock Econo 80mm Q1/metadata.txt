@@ -1,0 +1,3 @@
+product-name: Fortknox Discus Lock Econo 80mm Q:1
+sku: SKU:P020390
+category: Ironmongery

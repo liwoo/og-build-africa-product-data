@@ -1,0 +1,3 @@
+product-name: Academy Paint Brush Ebony 25mm
+sku: SKU:P018883
+category: Paint

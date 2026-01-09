@@ -1,0 +1,3 @@
+product-name: Kaufmann Utility Knife With Snap Off Blade
+sku: SKU:P000525
+category: Hand Tools

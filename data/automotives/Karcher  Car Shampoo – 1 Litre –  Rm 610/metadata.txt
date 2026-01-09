@@ -1,0 +1,3 @@
+product-name: Karcher  Car Shampoo – 1 Litre –  Rm 610
+sku: SKU:P021481
+category: Appliances

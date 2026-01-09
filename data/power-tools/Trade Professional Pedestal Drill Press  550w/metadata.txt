@@ -1,0 +1,3 @@
+product-name: Trade Professional Pedestal Drill Press  550w
+sku: SKU:P000084
+category: Power Tools

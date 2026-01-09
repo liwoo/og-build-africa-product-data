@@ -1,0 +1,3 @@
+product-name: Eurolux Bulb Pygmy  E27 15W Warm White
+sku: SKU:P022157
+category: Electricals

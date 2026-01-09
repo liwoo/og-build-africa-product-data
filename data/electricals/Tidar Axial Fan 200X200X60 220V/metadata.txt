@@ -1,0 +1,3 @@
+product-name: Tidar Axial Fan 200X200X60 220V
+sku: SKU:P002412
+category: Electricals

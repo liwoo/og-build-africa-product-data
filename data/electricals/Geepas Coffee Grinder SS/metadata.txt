@@ -1,0 +1,3 @@
+product-name: Geepas Coffee Grinder S/S
+sku: SKU:P020928
+category: Electricals

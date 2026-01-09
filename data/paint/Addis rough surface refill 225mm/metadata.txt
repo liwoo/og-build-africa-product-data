@@ -1,0 +1,3 @@
+product-name: Addis rough surface refill 225mm
+sku: SKU:P013915
+category: Paint

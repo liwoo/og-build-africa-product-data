@@ -1,0 +1,3 @@
+product-name: Prestige Plastic Rolling Pin
+sku: SKU:P022558
+category: Homeware

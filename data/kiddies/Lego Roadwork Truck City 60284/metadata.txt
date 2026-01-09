@@ -1,0 +1,3 @@
+product-name: Lego Roadwork Truck City 60284
+sku: SKU:P021351
+category: Toys

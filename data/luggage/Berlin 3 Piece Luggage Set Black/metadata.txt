@@ -1,0 +1,3 @@
+product-name: Berlin 3 Piece Luggage Set Black
+sku: SKU:P016230
+category: Luggage

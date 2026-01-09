@@ -1,0 +1,3 @@
+product-name: Bosch Sabre Saw – Gsa 1100 E
+sku: SKU:P015738
+category: Power Tools

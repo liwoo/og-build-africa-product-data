@@ -1,0 +1,3 @@
+product-name: Kaufmann Socket 1/2 Inch Drive 24mm
+sku: SKU:P000427
+category: Hand Tools

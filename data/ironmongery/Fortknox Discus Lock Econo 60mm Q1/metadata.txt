@@ -1,0 +1,3 @@
+product-name: Fortknox Discus Lock Econo 60mm Q:1
+sku: SKU:P020353
+category: Ironmongery

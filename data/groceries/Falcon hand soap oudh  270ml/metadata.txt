@@ -1,0 +1,3 @@
+product-name: Falcon hand soap oudh  270ml
+sku: SKU:P023928
+category: Groceries

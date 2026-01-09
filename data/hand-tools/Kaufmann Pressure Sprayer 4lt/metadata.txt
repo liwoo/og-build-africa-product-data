@@ -1,0 +1,3 @@
+product-name: Kaufmann Pressure Sprayer 4lt
+sku: SKU:P000352
+category: Hand Tools

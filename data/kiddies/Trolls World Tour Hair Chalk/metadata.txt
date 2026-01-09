@@ -1,0 +1,3 @@
+product-name: Trolls World Tour Hair Chalk
+sku: SKU:P021670
+category: Toys

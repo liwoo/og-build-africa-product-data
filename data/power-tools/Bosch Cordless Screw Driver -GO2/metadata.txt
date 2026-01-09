@@ -1,0 +1,3 @@
+product-name: Bosch Cordless Screw Driver -GO2
+sku: SKU:P011462
+category: Power Tools

@@ -1,0 +1,3 @@
+product-name: Geepas Mosquito Swatter GMS1150
+sku: SKU:P023031
+category: Electricals

@@ -1,0 +1,3 @@
+product-name: Lego Forest Camper Van and Sailboat 41681
+sku: SKU:P021333
+category: Toys

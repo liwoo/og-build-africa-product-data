@@ -1,0 +1,3 @@
+product-name: Lego Medieval Castle Creator 31120
+sku: SKU:P021324
+category: Toys

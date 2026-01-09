@@ -1,0 +1,3 @@
+product-name: Bosch Angle Grinder -GWS 24-230
+sku: SKU:P011472
+category: Power Tools

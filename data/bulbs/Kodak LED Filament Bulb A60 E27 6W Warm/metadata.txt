@@ -1,0 +1,3 @@
+product-name: Kodak LED Filament Bulb A60 E27 6W Warm
+sku: SKU:P022634
+category: Electricals

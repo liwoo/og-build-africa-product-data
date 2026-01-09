@@ -1,0 +1,3 @@
+product-name: Eurolux Carlton Pendant 300mm Black
+sku: SKU:P022904
+category: Lights

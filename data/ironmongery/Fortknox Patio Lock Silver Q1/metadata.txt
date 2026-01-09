@@ -1,0 +1,3 @@
+product-name: Fortknox Patio Lock Silver Q:1
+sku: SKU:P020374
+category: Ironmongery

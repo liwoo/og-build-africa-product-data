@@ -1,0 +1,3 @@
+product-name: Academy Roller Textured Complete 225mm
+sku: SKU:P001407
+category: Paint

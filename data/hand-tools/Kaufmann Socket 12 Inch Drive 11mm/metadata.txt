@@ -1,0 +1,3 @@
+product-name: Kaufmann Socket 1/2 Inch Drive 11mm
+sku: SKU:P000414
+category: Hand Tools

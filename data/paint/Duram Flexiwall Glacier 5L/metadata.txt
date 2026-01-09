@@ -1,0 +1,3 @@
+product-name: Duram Flexiwall Glacier 5L
+sku: SKU:P018058
+category: Paint

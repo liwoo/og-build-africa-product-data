@@ -1,0 +1,3 @@
+product-name: Goldair Desk Fan Copper Metal 8 Inch
+sku: SKU:P016942
+category: Appliances

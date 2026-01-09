@@ -1,0 +1,3 @@
+product-name: Addis Toolbox 48cm
+sku: SKU:P013940
+category: Storage

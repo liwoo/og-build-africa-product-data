@@ -1,0 +1,3 @@
+product-name: Tork Craft Chassis – Screw – Sheet Metal Punch 32mm
+sku: SKU:P014171
+category: Fasteners

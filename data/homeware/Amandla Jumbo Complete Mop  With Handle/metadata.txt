@@ -1,0 +1,3 @@
+product-name: Amandla Jumbo Complete Mop  With Handle
+sku: SKU:P007478
+category: Homeware

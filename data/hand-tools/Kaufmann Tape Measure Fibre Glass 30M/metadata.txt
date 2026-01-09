@@ -1,0 +1,3 @@
+product-name: Kaufmann Tape Measure Fibre Glass 30M
+sku: SKU:P000690
+category: Hand Tools

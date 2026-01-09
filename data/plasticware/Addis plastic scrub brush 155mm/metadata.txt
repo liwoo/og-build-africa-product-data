@@ -1,0 +1,3 @@
+product-name: Addis plastic scrub brush 155mm
+sku: SKU:P013906
+category: Plasticware

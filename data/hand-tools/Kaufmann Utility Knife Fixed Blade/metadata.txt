@@ -1,0 +1,3 @@
+product-name: Kaufmann Utility Knife Fixed Blade
+sku: SKU:P000521
+category: Hand Tools

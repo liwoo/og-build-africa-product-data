@@ -1,0 +1,3 @@
+product-name: Sand paper gen purpose p40 300mm x 1m
+sku: SKU:P023851
+category: Abrasives

@@ -1,0 +1,3 @@
+product-name: Handymans Paint Stripper 1l
+sku: SKU:P007276
+category: Paint

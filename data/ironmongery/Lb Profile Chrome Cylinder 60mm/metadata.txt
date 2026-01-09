@@ -1,0 +1,3 @@
+product-name: Lb Profile Chrome Cylinder 60mm
+sku: SKU:P001055
+category: Ironmongery

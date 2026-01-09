@@ -1,0 +1,3 @@
+product-name: Tork Craft Glass & Tile Drill 12mm
+sku: SKU:P014399
+category: Drill & Bits

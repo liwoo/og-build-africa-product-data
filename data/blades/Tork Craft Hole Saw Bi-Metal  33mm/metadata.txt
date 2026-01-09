@@ -1,0 +1,3 @@
+product-name: Tork Craft Hole Saw Bi-Metal  33mm
+sku: SKU:P014476
+category: Blades

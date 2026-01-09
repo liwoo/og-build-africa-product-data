@@ -1,0 +1,3 @@
+product-name: Tork Craft Screwdriver Pozi. No.1 x  75mm
+sku: SKU:P014863
+category: Hand Tools

@@ -1,0 +1,3 @@
+product-name: Duram Stoep Enamel Platinum 1L
+sku: SKU:P018280
+category: Paint

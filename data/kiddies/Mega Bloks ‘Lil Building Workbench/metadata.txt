@@ -1,0 +1,3 @@
+product-name: Mega Bloks ‘Lil Building Workbench
+sku: SKU:P021609
+category: Toys

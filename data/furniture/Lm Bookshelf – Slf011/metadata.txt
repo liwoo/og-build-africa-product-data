@@ -1,0 +1,3 @@
+product-name: Lm Bookshelf – Slf011
+sku: SKU:P016352
+category: Furniture

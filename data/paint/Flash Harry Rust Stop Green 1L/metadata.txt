@@ -1,0 +1,3 @@
+product-name: Flash Harry Rust Stop Green 1L
+sku: SKU:P013248
+category: Paint

@@ -1,0 +1,3 @@
+product-name: Duram Showfloor White 1L
+sku: SKU:P018293
+category: Paint

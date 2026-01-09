@@ -1,0 +1,3 @@
+product-name: Duram Armatex Sienna 5L
+sku: SKU:P018127
+category: Paint

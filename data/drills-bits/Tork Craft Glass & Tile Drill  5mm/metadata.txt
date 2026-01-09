@@ -1,0 +1,3 @@
+product-name: Tork Craft Glass & Tile Drill  5mm
+sku: SKU:P014401
+category: Drills & Bits

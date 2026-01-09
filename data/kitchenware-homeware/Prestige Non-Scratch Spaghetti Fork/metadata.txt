@@ -1,0 +1,3 @@
+product-name: Prestige Non-Scratch Spaghetti Fork
+sku: SKU:P009562
+category: Homeware

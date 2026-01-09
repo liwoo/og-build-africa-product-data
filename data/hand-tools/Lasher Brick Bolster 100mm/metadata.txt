@@ -1,0 +1,3 @@
+product-name: Lasher Brick Bolster 100mm
+sku: SKU:P021242
+category: Hand Tools

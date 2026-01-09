@@ -1,0 +1,3 @@
+product-name: Kaufmann Socket Extension 1/2 Drive 125mm
+sku: SKU:P000434
+category: Hand Tools

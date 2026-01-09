@@ -1,0 +1,3 @@
+product-name: Eurolux Silicone Pendant White
+sku: SKU:P022901
+category: Lights

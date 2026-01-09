@@ -1,0 +1,3 @@
+product-name: Bosch Palm Router – Gkf 550
+sku: SKU:P015722
+category: Power Tools

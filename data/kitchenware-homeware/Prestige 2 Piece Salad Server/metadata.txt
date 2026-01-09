@@ -1,0 +1,3 @@
+product-name: Prestige 2 Piece Salad Server
+sku: SKU:P022860
+category: Homeware

@@ -1,0 +1,3 @@
+product-name: Tork Craft Glass & Tile Drill  3mm
+sku: SKU:P014400
+category: Power Tools Accessories

@@ -1,0 +1,3 @@
+product-name: Eurolux Mars 2 Solar & Sensor Wall Light Black
+sku: SKU:P022185
+category: Lights

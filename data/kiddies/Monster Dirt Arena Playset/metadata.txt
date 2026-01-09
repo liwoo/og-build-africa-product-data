@@ -1,0 +1,3 @@
+product-name: Monster Dirt Arena Playset
+sku: SKU:P013434
+category: Toys

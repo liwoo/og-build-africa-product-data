@@ -1,0 +1,3 @@
+product-name: Gav Hose Adaptor  – 1/4 Male   x  10mm
+sku: SKU:P014550
+category: Pneumatics

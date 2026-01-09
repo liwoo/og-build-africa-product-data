@@ -1,0 +1,3 @@
+product-name: Duram Showfloor Cement F/Primer 1L
+sku: SKU:P018303
+category: Paint

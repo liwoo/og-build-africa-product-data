@@ -1,0 +1,3 @@
+product-name: Lego Mia’s Soccer Cube
+sku: SKU:P021329
+category: Toys

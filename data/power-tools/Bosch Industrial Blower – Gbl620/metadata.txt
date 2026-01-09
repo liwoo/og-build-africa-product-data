@@ -1,0 +1,3 @@
+product-name: Bosch Industrial Blower – Gbl620
+sku: SKU:P015652
+category: Power Tools

@@ -1,0 +1,3 @@
+product-name: Eco Trolley Backpack – Black/Grey
+sku: SKU:P001169
+category: Luggage

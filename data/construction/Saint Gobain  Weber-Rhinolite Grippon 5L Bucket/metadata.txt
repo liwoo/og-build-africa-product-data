@@ -1,0 +1,3 @@
+product-name: Saint Gobain  Weber-Rhinolite Grippon 5L Bucket
+sku: SKU:P017280
+category: Construction

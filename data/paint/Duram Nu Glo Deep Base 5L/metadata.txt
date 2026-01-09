@@ -1,0 +1,3 @@
+product-name: Duram Nu Glo Deep Base 5L
+sku: SKU:P018168
+category: Paint

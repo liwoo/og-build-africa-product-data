@@ -1,0 +1,3 @@
+product-name: Prestige Steak Knife Set (6 Piece)
+sku: SKU:P022569
+category: Homeware

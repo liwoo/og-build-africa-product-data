@@ -1,0 +1,3 @@
+product-name: Prestige Extreme Hand Grater Long
+sku: SKU:P009519
+category: Homeware

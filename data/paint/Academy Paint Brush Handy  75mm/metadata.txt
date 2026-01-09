@@ -1,0 +1,3 @@
+product-name: Academy Paint Brush Handy  75mm
+sku: SKU:P001442
+category: Paint

@@ -1,0 +1,3 @@
+product-name: Eurolux Day/Night Sensor LED Ultrasonic  B22 10W Cw
+sku: SKU:P022165
+category: Electricals

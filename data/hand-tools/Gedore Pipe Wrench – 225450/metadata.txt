@@ -1,0 +1,3 @@
+product-name: Gedore Pipe Wrench – 225/450
+sku: SKU:P016917
+category: Hand Tools

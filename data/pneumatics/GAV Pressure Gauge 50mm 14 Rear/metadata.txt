@@ -1,0 +1,3 @@
+product-name: GAV Pressure Gauge 50mm 1/4 Rear
+sku: SKU:P018866
+category: Pneumatics

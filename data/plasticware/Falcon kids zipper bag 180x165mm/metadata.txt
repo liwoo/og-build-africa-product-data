@@ -1,0 +1,3 @@
+product-name: Falcon kids zipper bag 180x165mm
+sku: SKU:P023927
+category: Plasticware

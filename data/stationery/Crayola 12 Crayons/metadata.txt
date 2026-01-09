@@ -1,0 +1,3 @@
+product-name: Crayola 12 Crayons
+sku: SKU:P008696
+category: Stationery

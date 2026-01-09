@@ -1,0 +1,3 @@
+product-name: Bestway Fruitastic Armbands
+sku: SKU:P012505
+category: Toys

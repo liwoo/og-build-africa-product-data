@@ -1,0 +1,3 @@
+product-name: Academy Roller Sponge Corrugated 225mm
+sku: SKU:P001406
+category: Paint

@@ -1,0 +1,3 @@
+product-name: Mackie Padlock Iron 2k/a 40mm
+sku: SKU:P007177
+category: Ironmongery

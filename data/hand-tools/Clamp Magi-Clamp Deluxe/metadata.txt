@@ -1,0 +1,3 @@
+product-name: Clamp Magi-Clamp Deluxe
+sku: SKU:P000092
+category: Hand Tools

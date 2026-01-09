@@ -1,0 +1,3 @@
+product-name: Eurolux Swan 3-Light Spot Round White & Chrome
+sku: SKU:P022196
+category: Lights

@@ -1,0 +1,3 @@
+product-name: Weber Key It 5 Litres
+sku: SKU:P023509
+category: Adhesives

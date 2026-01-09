@@ -1,0 +1,3 @@
+product-name: Upper Edge Polystyrene Medallion #R15
+sku: SKU:P011598
+category: Homeware

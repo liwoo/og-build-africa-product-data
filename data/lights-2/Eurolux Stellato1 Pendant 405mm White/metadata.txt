@@ -1,0 +1,3 @@
+product-name: Eurolux Stellato1 Pendant 405mm White
+sku: SKU:P022895
+category: Lights

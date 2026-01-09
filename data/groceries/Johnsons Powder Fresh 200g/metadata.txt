@@ -1,0 +1,3 @@
+product-name: Johnsons Powder Fresh 200g
+sku: SKU:P019205
+category: Groceries

@@ -1,0 +1,3 @@
+product-name: Busbar Insulation 12X20X16 Mc1260
+sku: SKU:P002581
+category: Others

@@ -1,0 +1,3 @@
+product-name: Addis Twist Mop
+sku: SKU:P013944
+category: Plasticware

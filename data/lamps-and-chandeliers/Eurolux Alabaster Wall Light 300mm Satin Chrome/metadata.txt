@@ -1,0 +1,3 @@
+product-name: Eurolux Alabaster Wall Light 300mm Satin Chrome
+sku: SKU:P022199
+category: Lights

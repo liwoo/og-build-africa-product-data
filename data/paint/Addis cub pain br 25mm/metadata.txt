@@ -1,0 +1,3 @@
+product-name: Addis cub pain br 25mm
+sku: SKU:P013839
+category: Paint

@@ -1,0 +1,3 @@
+product-name: Sollatek Tv Guard
+sku: SKU:P004173
+category: Electricals

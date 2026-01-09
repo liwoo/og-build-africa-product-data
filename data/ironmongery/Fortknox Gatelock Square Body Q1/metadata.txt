@@ -1,0 +1,3 @@
+product-name: Fortknox Gatelock Square Body Q:1
+sku: SKU:P005136
+category: Ironmongery

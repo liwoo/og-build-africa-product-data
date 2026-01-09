@@ -1,0 +1,3 @@
+product-name: Fisher Price My 1St Trumpet
+sku: SKU:P021636
+category: Toys

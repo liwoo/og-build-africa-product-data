@@ -1,0 +1,3 @@
+product-name: Falcon Hand Soap Oud  600ml
+sku: SKU:P023929
+category: Groceries

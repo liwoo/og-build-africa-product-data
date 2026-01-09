@@ -1,0 +1,3 @@
+product-name: Tork Craft T – Type Slotting Cutter 1/2X1/2
+sku: SKU:P015015
+category: Blades

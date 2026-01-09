@@ -1,0 +1,3 @@
+product-name: Kaufmann Spirit Level Aluminium 800mm
+sku: SKU:P000476
+category: Hand Tools

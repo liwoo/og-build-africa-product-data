@@ -1,0 +1,3 @@
+product-name: Weird Science Body And Bones
+sku: SKU:P021673
+category: Toys

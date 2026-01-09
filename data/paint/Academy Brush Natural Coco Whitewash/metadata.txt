@@ -1,0 +1,3 @@
+product-name: Academy Brush Natural Coco Whitewash
+sku: SKU:P001461
+category: Paint

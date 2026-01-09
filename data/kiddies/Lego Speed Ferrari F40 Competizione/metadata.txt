@@ -1,0 +1,3 @@
+product-name: Lego Speed Ferrari F40 Competizione
+sku: SKU:P001520
+category: Toys

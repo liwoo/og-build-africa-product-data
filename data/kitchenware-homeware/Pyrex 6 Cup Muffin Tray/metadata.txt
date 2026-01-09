@@ -1,0 +1,3 @@
+product-name: Pyrex 6 Cup Muffin Tray
+sku: SKU:P022738
+category: Homeware

@@ -1,0 +1,3 @@
+product-name: Lego City Race Boat Transporter
+sku: SKU:P001560
+category: Toys

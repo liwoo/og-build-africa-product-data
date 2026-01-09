@@ -1,0 +1,3 @@
+product-name: Wynn’S Cleen Green 500ml
+sku: SKU:P015309
+category: Automotives

@@ -1,0 +1,3 @@
+product-name: Eurolux Solar Foot Light 200mm Grey
+sku: SKU:P022182
+category: Lights

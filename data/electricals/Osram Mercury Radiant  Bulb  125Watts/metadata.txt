@@ -1,0 +1,3 @@
+product-name: Osram Mercury Radiant  Bulb  125Watts
+sku: SKU:P002459
+category: Electricals

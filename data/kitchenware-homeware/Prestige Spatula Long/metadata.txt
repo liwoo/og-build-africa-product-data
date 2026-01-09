@@ -1,0 +1,3 @@
+product-name: Prestige Spatula Long
+sku: SKU:P016513
+category: Homeware

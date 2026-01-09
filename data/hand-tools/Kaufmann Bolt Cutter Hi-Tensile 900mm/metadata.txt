@@ -1,0 +1,3 @@
+product-name: Kaufmann Bolt Cutter Hi-Tensile 900mm
+sku: SKU:P000257
+category: Hand Tools

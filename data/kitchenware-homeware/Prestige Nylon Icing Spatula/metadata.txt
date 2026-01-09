@@ -1,0 +1,3 @@
+product-name: Prestige Nylon Icing Spatula
+sku: SKU:P009525
+category: Homeware

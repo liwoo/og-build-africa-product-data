@@ -1,0 +1,3 @@
+product-name: Kaufmann Utility Knife Heavy Duty With Blades
+sku: SKU:P000522
+category: Hand Tools

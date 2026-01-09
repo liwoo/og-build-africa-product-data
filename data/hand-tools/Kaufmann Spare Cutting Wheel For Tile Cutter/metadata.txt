@@ -1,0 +1,3 @@
+product-name: Kaufmann Spare Cutting Wheel For Tile Cutter
+sku: SKU:P000470
+category: Hand Tools

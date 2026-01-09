@@ -1,0 +1,3 @@
+product-name: Addis Jerry-Can Replacement Set
+sku: SKU:P013891
+category: Plasticware

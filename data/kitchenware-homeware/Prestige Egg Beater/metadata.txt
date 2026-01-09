@@ -1,0 +1,3 @@
+product-name: Prestige Egg Beater
+sku: SKU:P009494
+category: Homeware

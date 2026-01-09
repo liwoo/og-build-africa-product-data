@@ -1,0 +1,3 @@
+product-name: Stingry Nexus Full Set (Red)
+sku: SKU:P013130
+category: Automotives

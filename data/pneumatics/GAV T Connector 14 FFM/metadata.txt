@@ -1,0 +1,3 @@
+product-name: GAV T Connector 1/4 FFM
+sku: SKU:P018851
+category: Pneumatics

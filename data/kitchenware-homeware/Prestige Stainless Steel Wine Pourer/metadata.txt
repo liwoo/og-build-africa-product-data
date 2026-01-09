@@ -1,0 +1,3 @@
+product-name: Prestige Stainless Steel Wine Pourer
+sku: SKU:P009582
+category: Homeware

@@ -1,0 +1,3 @@
+product-name: Eurolux LED Bulb J78 R7S 5W Warm White
+sku: SKU:P022161
+category: Electricals

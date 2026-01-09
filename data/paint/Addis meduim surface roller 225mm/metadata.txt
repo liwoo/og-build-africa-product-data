@@ -1,0 +1,3 @@
+product-name: Addis meduim surface roller 225mm
+sku: SKU:P013899
+category: Paint

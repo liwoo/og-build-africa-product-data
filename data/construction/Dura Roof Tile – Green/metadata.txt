@@ -1,0 +1,3 @@
+product-name: Dura Roof Tile – Green
+sku: SKU:P016120
+category: Construction

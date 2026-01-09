@@ -1,0 +1,3 @@
+product-name: Eurolux Day/Night Switch 10 Amp Red Colour
+sku: SKU:P022200
+category: Lights

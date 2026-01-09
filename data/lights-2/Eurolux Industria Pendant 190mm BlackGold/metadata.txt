@@ -1,0 +1,3 @@
+product-name: Eurolux Industria Pendant 190mm Black/Gold
+sku: SKU:P022896
+category: Lights

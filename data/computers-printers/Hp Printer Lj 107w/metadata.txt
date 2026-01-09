@@ -1,0 +1,3 @@
+product-name: Hp Printer Lj 107w
+sku: SKU:P021821
+category: Computers & Printers

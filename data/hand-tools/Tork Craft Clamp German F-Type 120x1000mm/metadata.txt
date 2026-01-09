@@ -1,0 +1,3 @@
+product-name: Tork Craft Clamp German F-Type 120x1000mm
+sku: SKU:P014205
+category: Hand Tools

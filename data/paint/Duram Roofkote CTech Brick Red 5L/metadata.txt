@@ -1,0 +1,3 @@
+product-name: Duram Roofkote C/Tech Brick Red 5L
+sku: SKU:P018379
+category: Paint

@@ -1,0 +1,3 @@
+product-name: Lego Fire Hazard Truck City 60279
+sku: SKU:P021348
+category: Toys

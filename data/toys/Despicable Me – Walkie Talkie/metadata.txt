@@ -1,0 +1,3 @@
+product-name: Despicable Me – Walkie Talkie
+sku: SKU:P021624
+category: Toys

@@ -1,0 +1,3 @@
+product-name: Tork Craft G-Clamp Heavy Duty 100mm 4
+sku: SKU:P014196
+category: Hand Tools

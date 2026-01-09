@@ -1,0 +1,3 @@
+product-name: Prestige Swivel Blade Speed Peeler
+sku: SKU:P009563
+category: Homeware

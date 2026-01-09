@@ -1,0 +1,3 @@
+product-name: Tork Craft Plier Flat Nose 120mm
+sku: SKU:P014646
+category: Hand Tools

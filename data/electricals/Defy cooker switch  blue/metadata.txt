@@ -1,0 +1,3 @@
+product-name: Defy cooker switch  blue
+sku: SKU:P003228
+category: Electricals

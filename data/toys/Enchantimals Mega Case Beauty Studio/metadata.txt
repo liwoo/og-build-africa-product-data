@@ -1,0 +1,3 @@
+product-name: Enchantimals Mega Case Beauty Studio
+sku: SKU:P021627
+category: Toys

@@ -1,0 +1,3 @@
+product-name: HRK bulb 40w golf frosted Es
+sku: SKU:P002484
+category: Electricals

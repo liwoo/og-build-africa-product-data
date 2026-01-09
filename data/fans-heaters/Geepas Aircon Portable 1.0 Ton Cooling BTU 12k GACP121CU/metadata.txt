@@ -1,0 +1,3 @@
+product-name: Geepas Aircon Portable 1.0 Ton Cooling BTU 12k GACP121CU
+sku: SKU:P021005
+category: Appliances

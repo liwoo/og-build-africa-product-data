@@ -1,0 +1,3 @@
+product-name: Lego Heavy-Duty Excavator Techinic 42121
+sku: SKU:P021341
+category: Toys

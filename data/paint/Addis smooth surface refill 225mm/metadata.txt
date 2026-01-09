@@ -1,0 +1,3 @@
+product-name: Addis smooth surface refill 225mm
+sku: SKU:P013927
+category: Paint

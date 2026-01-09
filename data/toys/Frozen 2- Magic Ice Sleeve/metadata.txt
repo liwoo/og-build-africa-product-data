@@ -1,0 +1,3 @@
+product-name: Frozen 2- Magic Ice Sleeve
+sku: SKU:P021639
+category: Toys

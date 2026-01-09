@@ -1,0 +1,3 @@
+product-name: Ma Thomas & Friends Small Push Al
+sku: SKU:P021594
+category: Toys

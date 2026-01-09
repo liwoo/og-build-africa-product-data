@@ -1,0 +1,3 @@
+product-name: Pvc End Cap 50mm
+sku: SKU:P006175
+category: Plumbing

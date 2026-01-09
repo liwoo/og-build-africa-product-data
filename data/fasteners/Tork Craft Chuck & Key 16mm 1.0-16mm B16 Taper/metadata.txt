@@ -1,0 +1,3 @@
+product-name: Tork Craft Chuck & Key 16mm 1.0-16mm B16 Taper
+sku: SKU:P014189
+category: Fasteners

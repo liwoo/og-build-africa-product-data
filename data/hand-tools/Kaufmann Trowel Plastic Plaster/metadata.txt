@@ -1,0 +1,3 @@
+product-name: Kaufmann Trowel Plastic Plaster
+sku: SKU:P000514
+category: Hand Tools

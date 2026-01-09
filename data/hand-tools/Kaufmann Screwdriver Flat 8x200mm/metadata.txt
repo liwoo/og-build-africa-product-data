@@ -1,0 +1,3 @@
+product-name: Kaufmann Screwdriver Flat 8x200mm
+sku: SKU:P000387
+category: Hand Tools

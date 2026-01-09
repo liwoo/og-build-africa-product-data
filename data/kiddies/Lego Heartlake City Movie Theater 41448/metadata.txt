@@ -1,0 +1,3 @@
+product-name: Lego Heartlake City Movie Theater 41448
+sku: SKU:P021326
+category: Toys

@@ -1,0 +1,3 @@
+product-name: Addis Wendy Feather Duster
+sku: SKU:P013974
+category: Plasticware

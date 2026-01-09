@@ -1,0 +1,3 @@
+product-name: Basin Mixer E2 HG31733
+sku: SKU:P016744
+category: Sanware

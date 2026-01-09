@@ -1,0 +1,3 @@
+product-name: Geepas Microwave Oven Manual 1X1 20l GMO1894
+sku: SKU:P020860
+category: Appliances

@@ -1,0 +1,3 @@
+product-name: Duram Roofkote C/Tech Burnt Clay 5L
+sku: SKU:P018380
+category: Paint

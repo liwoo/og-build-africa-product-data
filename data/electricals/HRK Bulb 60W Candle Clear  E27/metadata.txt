@@ -1,0 +1,3 @@
+product-name: HRK Bulb 60W Candle Clear  E27
+sku: SKU:P002488
+category: Electricals

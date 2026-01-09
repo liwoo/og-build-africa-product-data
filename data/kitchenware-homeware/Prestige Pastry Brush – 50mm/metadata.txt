@@ -1,0 +1,3 @@
+product-name: Prestige Pastry Brush – 50mm
+sku: SKU:P009468
+category: Homeware

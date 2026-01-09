@@ -1,0 +1,3 @@
+product-name: “Eureka Drill Bit “”Steck-Dreh-Sitz”” (SDS) Plus 16.0X400mm – 1 Qty”
+sku: SKU:P004926
+category: Drills & Bits

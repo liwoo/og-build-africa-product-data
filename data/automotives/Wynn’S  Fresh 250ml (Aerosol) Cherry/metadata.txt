@@ -1,0 +1,3 @@
+product-name: Wynn’S  Fresh 250ml (Aerosol) Cherry
+sku: SKU:P015328
+category: Automotives

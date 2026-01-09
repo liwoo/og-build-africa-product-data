@@ -1,0 +1,3 @@
+product-name: Kaufmann Tape Measure Fibre Glass Crp-J3 100M
+sku: SKU:P000684
+category: Hand Tools

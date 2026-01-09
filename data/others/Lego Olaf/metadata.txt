@@ -1,0 +1,3 @@
+product-name: Lego Olaf
+sku: SKU:P001751
+category: Others

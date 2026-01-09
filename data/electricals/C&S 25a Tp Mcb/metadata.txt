@@ -1,0 +1,3 @@
+product-name: C&S 25a Tp Mcb
+sku: SKU:P002628
+category: Electricals

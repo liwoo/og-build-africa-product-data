@@ -1,0 +1,3 @@
+product-name: Mackie Padlock Discus 4k/a 70mm
+sku: SKU:P007174
+category: Ironmongery

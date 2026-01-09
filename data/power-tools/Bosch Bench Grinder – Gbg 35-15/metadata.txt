@@ -1,0 +1,3 @@
+product-name: Bosch Bench Grinder – Gbg 35-15
+sku: SKU:P015703
+category: Power Tools

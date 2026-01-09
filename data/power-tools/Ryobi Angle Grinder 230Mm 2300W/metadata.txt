@@ -1,0 +1,3 @@
+product-name: Ryobi Angle Grinder 230Mm 2300W
+sku: SKU:P026626
+category: Power Tools

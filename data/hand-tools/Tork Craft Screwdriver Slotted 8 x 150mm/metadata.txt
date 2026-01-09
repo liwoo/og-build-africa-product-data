@@ -1,0 +1,3 @@
+product-name: Tork Craft Screwdriver Slotted 8 x 150mm
+sku: SKU:P014876
+category: Hand Tools

@@ -1,0 +1,3 @@
+product-name: Winfun – Smart Learning Board
+sku: SKU:P008750
+category: Toys

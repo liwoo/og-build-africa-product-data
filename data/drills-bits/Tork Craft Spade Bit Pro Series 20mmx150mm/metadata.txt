@@ -1,0 +1,3 @@
+product-name: Tork Craft Spade Bit Pro Series 20mmx150mm
+sku: SKU:P014973
+category: Drills & Bits

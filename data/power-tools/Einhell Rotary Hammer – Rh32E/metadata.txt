@@ -1,0 +1,3 @@
+product-name: Einhell Rotary Hammer – Rh32E
+sku: SKU:P017784
+category: Power Tools

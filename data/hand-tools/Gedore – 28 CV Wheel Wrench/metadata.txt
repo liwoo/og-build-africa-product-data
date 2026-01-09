@@ -1,0 +1,3 @@
+product-name: Gedore – 28 CV Wheel Wrench
+sku: SKU:P006442
+category: Hand Tools

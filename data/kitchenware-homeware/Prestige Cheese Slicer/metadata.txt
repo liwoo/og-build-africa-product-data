@@ -1,0 +1,3 @@
+product-name: Prestige Cheese Slicer
+sku: SKU:P009485
+category: Homeware

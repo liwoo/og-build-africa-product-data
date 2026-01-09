@@ -1,0 +1,3 @@
+product-name: Lego Bird of Paradise 10289
+sku: SKU:P021311
+category: Toys

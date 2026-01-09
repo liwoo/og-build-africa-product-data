@@ -1,0 +1,3 @@
+product-name: Wynn’S Kwik Kwik Wash & Wax 500ml
+sku: SKU:P015334
+category: Automotives

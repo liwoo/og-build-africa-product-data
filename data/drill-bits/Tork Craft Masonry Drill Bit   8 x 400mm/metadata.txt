@@ -1,0 +1,3 @@
+product-name: Tork Craft Masonry Drill Bit   8 x 400mm
+sku: SKU:P014582
+category: Drill & Bits

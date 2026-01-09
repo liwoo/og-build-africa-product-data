@@ -1,0 +1,3 @@
+product-name: Hp Keyboard K200 Usb
+sku: SKU:P021806
+category: Computers & Printers

@@ -1,0 +1,3 @@
+product-name: Sistema Soup Mug To Go – Small
+sku: SKU:P020571
+category: Homeware

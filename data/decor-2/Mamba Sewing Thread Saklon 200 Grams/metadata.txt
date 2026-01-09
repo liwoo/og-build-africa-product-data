@@ -1,0 +1,3 @@
+product-name: Mamba Sewing Thread Saklon 200 Grams
+sku: SKU:P000678
+category: Décor

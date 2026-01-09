@@ -1,0 +1,3 @@
+product-name: Tork Craft Screwdriver Slotted 8 x 200mm
+sku: SKU:P014877
+category: Hand Tools

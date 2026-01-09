@@ -1,0 +1,3 @@
+product-name: Kaufmann Pliers Long Nose 150mm
+sku: SKU:P000343
+category: Hand Tools

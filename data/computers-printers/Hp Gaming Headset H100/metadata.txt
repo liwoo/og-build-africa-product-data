@@ -1,0 +1,3 @@
+product-name: Hp Gaming Headset H100
+sku: SKU:P021809
+category: Computers & Printers

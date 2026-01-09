@@ -1,0 +1,3 @@
+product-name: Prestige Braai & Kitchen Tongs
+sku: SKU:P022561
+category: Homeware

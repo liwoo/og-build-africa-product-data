@@ -1,0 +1,3 @@
+product-name: Hillaldam Guide – Galvanised 48/19B
+sku: SKU:P007046
+category: Construction

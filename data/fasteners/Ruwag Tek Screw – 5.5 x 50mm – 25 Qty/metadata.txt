@@ -1,0 +1,3 @@
+product-name: Ruwag Tek Screw – 5.5 x 50mm – 25 Qty
+sku: SKU:P010801
+category: Fasteners

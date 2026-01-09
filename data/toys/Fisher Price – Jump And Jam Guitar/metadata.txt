@@ -1,0 +1,3 @@
+product-name: Fisher Price – Jump And Jam Guitar
+sku: SKU:P021630
+category: Toys

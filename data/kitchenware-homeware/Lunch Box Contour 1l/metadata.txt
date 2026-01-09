@@ -1,0 +1,3 @@
+product-name: Lunch Box Contour 1l
+sku: SKU:P001670
+category: Homeware

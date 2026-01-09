@@ -1,0 +1,3 @@
+product-name: Sovereign Padlock Quality Insurance
+sku: SKU:P001080
+category: Ironmongery

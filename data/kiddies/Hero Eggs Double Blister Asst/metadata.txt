@@ -1,0 +1,3 @@
+product-name: Hero Eggs Double Blister Asst
+sku: SKU:P021641
+category: Toys

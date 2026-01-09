@@ -1,0 +1,3 @@
+product-name: Bosch Rotary Hammer Solo – Gbh 180-Li
+sku: SKU:P015674
+category: Power Tools

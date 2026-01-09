@@ -1,0 +1,3 @@
+product-name: Kaufmann Pliers 5 Piece Set Micro
+sku: SKU:P000333
+category: Hand Tools

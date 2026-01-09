@@ -1,0 +1,3 @@
+product-name: Duram Enamel & Trim Deep Base 1L
+sku: SKU:P018030
+category: Paint

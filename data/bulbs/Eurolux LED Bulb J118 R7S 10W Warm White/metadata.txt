@@ -1,0 +1,3 @@
+product-name: Eurolux LED Bulb J118 R7S 10W Warm White
+sku: SKU:P022159
+category: Electricals

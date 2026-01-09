@@ -1,0 +1,3 @@
+product-name: Prestige Roaster – 395 x 280 x 75mm
+sku: SKU:P009507
+category: Homeware

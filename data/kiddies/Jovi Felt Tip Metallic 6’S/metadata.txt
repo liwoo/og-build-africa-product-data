@@ -1,0 +1,3 @@
+product-name: Jovi Felt Tip Metallic 6’S.
+sku: SKU:P008372
+category: Toys

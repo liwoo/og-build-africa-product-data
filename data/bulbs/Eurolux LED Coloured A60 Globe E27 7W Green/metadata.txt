@@ -1,0 +1,3 @@
+product-name: Eurolux LED Coloured A60 Globe E27 7W Green
+sku: SKU:P022145
+category: Electricals

@@ -1,0 +1,3 @@
+product-name: Tork Craft Plier Mini Long Nose 120mm
+sku: SKU:P014653
+category: Hand Tools

@@ -1,0 +1,3 @@
+product-name: Addis economy toilet brush set blue
+sku: SKU:P013852
+category: Plasticware

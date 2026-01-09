@@ -1,0 +1,3 @@
+product-name: Fortknox Padlock Brass 20mm Q:1
+sku: SKU:P020369
+category: Ironmongery

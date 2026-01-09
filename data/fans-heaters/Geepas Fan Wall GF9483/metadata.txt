@@ -1,0 +1,3 @@
+product-name: Geepas Fan Wall GF9483
+sku: SKU:P023013
+category: Fans & Heaters

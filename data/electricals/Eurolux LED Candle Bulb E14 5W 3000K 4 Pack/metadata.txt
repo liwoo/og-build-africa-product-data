@@ -1,0 +1,3 @@
+product-name: Eurolux LED Candle Bulb E14 5W 3000K 4 Pack
+sku: SKU:P022137
+category: Electricals

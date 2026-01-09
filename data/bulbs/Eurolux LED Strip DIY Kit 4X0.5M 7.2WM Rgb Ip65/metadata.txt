@@ -1,0 +1,3 @@
+product-name: Eurolux LED Strip DIY Kit 4X0.5M 7.2W/M Rgb Ip65
+sku: SKU:P022154
+category: Electricals

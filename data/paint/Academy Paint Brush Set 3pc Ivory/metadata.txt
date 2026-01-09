@@ -1,0 +1,3 @@
+product-name: Academy Paint Brush Set 3pc Ivory
+sku: SKU:P001423
+category: Paint

@@ -1,0 +1,3 @@
+product-name: Bennett Read Alphabot Robotic Vacuum Cleaner
+sku: SKU:P023430
+category: Appliances

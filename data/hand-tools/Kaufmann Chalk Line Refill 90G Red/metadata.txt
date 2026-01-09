@@ -1,0 +1,3 @@
+product-name: Kaufmann Chalk Line Refill 90G Red
+sku: SKU:P000270
+category: Hand Tools

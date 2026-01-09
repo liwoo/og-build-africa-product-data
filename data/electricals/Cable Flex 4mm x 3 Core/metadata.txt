@@ -1,0 +1,3 @@
+product-name: Cable Flex 4mm x 3 Core
+sku: SKU:P002963
+category: Electricals

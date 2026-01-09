@@ -1,0 +1,3 @@
+product-name: Prestige Stainless Steel Soup Ladle
+sku: SKU:P009542
+category: Homeware

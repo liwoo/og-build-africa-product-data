@@ -1,0 +1,3 @@
+product-name: Kaufmann Ball Pein Hammer Wooden Handle 200G
+sku: SKU:P000246
+category: Hand Tools

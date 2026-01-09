@@ -1,0 +1,3 @@
+product-name: Water Heater 2000W Kistenmacher
+sku: SKU:P004340
+category: Electricals

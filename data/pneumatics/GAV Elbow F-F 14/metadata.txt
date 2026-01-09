@@ -1,0 +1,3 @@
+product-name: GAV Elbow F-F 1/4
+sku: SKU:P018848
+category: Pneumatics

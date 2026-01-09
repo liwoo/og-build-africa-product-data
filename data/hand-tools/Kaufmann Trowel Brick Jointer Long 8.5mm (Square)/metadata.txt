@@ -1,0 +1,3 @@
+product-name: Kaufmann Trowel Brick Jointer Long 8.5mm (Square)
+sku: SKU:P000499
+category: Hand Tools

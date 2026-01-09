@@ -1,0 +1,3 @@
+product-name: LeapFrog Scout’s Learn Lights Remote
+sku: SKU:P009610
+category: Toys

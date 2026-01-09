@@ -1,0 +1,3 @@
+product-name: Lego Tractor 60287
+sku: SKU:P021352
+category: Toys

@@ -1,0 +1,3 @@
+product-name: Aiwa CD/MP3 Front Loader – AFCD-841
+sku: SKU:P016947
+category: Radio

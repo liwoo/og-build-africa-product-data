@@ -1,0 +1,3 @@
+product-name: Addis All Purpose – 55 Litre DIY Bin
+sku: SKU:P013808
+category: Storage

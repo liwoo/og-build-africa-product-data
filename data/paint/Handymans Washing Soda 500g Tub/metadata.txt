@@ -1,0 +1,3 @@
+product-name: Handymans Washing Soda 500g Tub
+sku: SKU:P007292
+category: Paint

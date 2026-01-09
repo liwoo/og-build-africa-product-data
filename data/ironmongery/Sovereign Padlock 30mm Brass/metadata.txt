@@ -1,0 +1,3 @@
+product-name: Sovereign Padlock 30mm Brass
+sku: SKU:P001075
+category: Ironmongery

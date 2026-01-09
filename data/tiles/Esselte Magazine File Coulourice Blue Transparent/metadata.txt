@@ -1,0 +1,3 @@
+product-name: Esselte Magazine File Coulourice Blue Transparent
+sku: SKU:P016492
+category: Tiles

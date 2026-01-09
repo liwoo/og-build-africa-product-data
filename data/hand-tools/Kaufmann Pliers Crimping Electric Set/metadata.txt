@@ -1,0 +1,3 @@
+product-name: Kaufmann Pliers Crimping Electric Set
+sku: SKU:P000340
+category: Hand Tools

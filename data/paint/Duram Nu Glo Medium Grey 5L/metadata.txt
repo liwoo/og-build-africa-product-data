@@ -1,0 +1,3 @@
+product-name: Duram Nu Glo Medium Grey 5L
+sku: SKU:P018160
+category: Paint

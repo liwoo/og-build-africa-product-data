@@ -1,0 +1,3 @@
+product-name: Jik Bleach Regular – 1.5L
+sku: SKU:P021230
+category: Groceries

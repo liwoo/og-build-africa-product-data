@@ -1,0 +1,3 @@
+product-name: Tork Craft Plier Mini End Cutting 120mm
+sku: SKU:P014652
+category: Hand Tools

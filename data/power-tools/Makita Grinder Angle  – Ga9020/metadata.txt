@@ -1,0 +1,3 @@
+product-name: Makita Grinder Angle  – Ga9020
+sku: SKU:P022384
+category: Power Tools

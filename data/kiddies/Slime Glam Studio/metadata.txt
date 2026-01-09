@@ -1,0 +1,3 @@
+product-name: Slime Glam Studio
+sku: SKU:P021698
+category: Toys

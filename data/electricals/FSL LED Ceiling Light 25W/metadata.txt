@@ -1,0 +1,3 @@
+product-name: FSL LED Ceiling Light 25W
+sku: SKU:P022373
+category: Electricals

@@ -1,0 +1,3 @@
+product-name: Russell Hobbs Fan Mist RHMF10 18
+sku: SKU:P016443
+category: Fans & Heaters

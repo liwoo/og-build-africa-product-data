@@ -1,0 +1,3 @@
+product-name: Aiwa Home Theatre – 5.1 Channel – AHT-3000BT
+sku: SKU:P016956
+category: Appliances

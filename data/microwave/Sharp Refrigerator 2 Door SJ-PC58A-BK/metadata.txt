@@ -1,0 +1,3 @@
+product-name: Sharp Refrigerator 2 Door SJ-PC58A-BK
+sku: SKU:P016037
+category: Appliances

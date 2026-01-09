@@ -1,0 +1,3 @@
+product-name: MiTek Wall Tie  – 32 x 1.2 x 900mm
+sku: SKU:P008753
+category: Construction

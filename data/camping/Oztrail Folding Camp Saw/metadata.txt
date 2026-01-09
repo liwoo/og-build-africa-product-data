@@ -1,0 +1,3 @@
+product-name: Oztrail Folding Camp Saw
+sku: SKU:P012504
+category: Outdoor & Gardening

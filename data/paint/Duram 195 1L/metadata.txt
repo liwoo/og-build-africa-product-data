@@ -1,0 +1,3 @@
+product-name: Duram 195 1L
+sku: SKU:P018437
+category: Paint

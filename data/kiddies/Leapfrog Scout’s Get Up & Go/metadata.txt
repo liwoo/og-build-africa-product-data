@@ -1,0 +1,3 @@
+product-name: Leapfrog Scout’s Get Up & Go
+sku: SKU:P009611
+category: Toys

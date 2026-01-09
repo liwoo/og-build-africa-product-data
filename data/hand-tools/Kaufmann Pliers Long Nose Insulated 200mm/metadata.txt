@@ -1,0 +1,3 @@
+product-name: Kaufmann Pliers Long Nose Insulated 200mm
+sku: SKU:P000345
+category: Hand Tools

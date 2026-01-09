@@ -1,0 +1,3 @@
+product-name: HRK  40Watts Candle Frosted Bulb E27
+sku: SKU:P002482
+category: Electricals

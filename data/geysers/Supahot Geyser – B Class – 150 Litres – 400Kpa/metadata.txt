@@ -1,0 +1,3 @@
+product-name: Supahot Geyser – B Class – 150 Litres – 400Kpa
+sku: SKU:P025546
+category: Geysers

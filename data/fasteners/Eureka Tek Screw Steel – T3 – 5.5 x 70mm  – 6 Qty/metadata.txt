@@ -1,0 +1,3 @@
+product-name: Eureka Tek Screw Steel – T3 – 5.5 x 70mm  – 6 Qty
+sku: SKU:P005739
+category: Fasteners

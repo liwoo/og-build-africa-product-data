@@ -1,0 +1,3 @@
+product-name: Bosch Circular Saw Cordless – Gks 18 V-Li – Nla Reby
+sku: SKU:P015756
+category: Power Tools

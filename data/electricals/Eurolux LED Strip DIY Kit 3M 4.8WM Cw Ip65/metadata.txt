@@ -1,0 +1,3 @@
+product-name: Eurolux LED Strip DIY Kit 3M 4.8W/M Cw Ip65
+sku: SKU:P022151
+category: Electricals

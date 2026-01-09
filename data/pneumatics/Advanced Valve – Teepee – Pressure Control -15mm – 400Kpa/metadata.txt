@@ -1,0 +1,3 @@
+product-name: Advanced Valve – Teepee – Pressure Control -15mm – 400Kpa
+sku: SKU:P018627
+category: Pneumatics

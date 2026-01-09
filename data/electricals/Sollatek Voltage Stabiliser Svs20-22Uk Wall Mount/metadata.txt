@@ -1,0 +1,3 @@
+product-name: Sollatek Voltage Stabiliser Svs20-22Uk Wall Mount
+sku: SKU:P004181
+category: Electricals

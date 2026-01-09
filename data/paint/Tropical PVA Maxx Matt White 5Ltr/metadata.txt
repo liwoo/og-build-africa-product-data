@@ -1,0 +1,3 @@
+product-name: Tropical PVA Maxx Matt White 5Ltr
+sku: SKU:P017859
+category: Paint

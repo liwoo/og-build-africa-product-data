@@ -1,0 +1,3 @@
+product-name: Geepas Mist Fand With Remote GF-21160
+sku: SKU:P023000
+category: Appliances

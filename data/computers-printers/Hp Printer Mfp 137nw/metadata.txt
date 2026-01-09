@@ -1,0 +1,3 @@
+product-name: Hp Printer Mfp 137nw
+sku: SKU:P021823
+category: Computers & Printers

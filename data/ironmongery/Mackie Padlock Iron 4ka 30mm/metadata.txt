@@ -1,0 +1,3 @@
+product-name: Mackie Padlock Iron 4k/a 30mm
+sku: SKU:P007181
+category: Ironmongery

@@ -1,0 +1,3 @@
+product-name: Duram Showfloor Flagstone 1L
+sku: SKU:P018289
+category: Paint

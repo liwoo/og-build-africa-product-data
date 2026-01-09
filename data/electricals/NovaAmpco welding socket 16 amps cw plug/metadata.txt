@@ -1,0 +1,3 @@
+product-name: Nova/Ampco welding socket 16 amps c/w plug
+sku: SKU:P004356
+category: Electricals

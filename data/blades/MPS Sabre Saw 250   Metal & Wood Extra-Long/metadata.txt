@@ -1,0 +1,3 @@
+product-name: MPS Sabre Saw 250   Metal & Wood Extra-Long
+sku: SKU:P020650
+category: Blades

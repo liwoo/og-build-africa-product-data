@@ -1,0 +1,3 @@
+product-name: Duram Stoep Enamel White 1L
+sku: SKU:P018276
+category: Paint

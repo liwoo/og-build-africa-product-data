@@ -1,0 +1,3 @@
+product-name: Kaufmann Hole Saw Wood 5 Piece Set
+sku: SKU:P000308
+category: Hand Tools

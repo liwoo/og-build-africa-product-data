@@ -1,0 +1,3 @@
+product-name: Tork Craft Masonry Drill Bit 20 x 400mm
+sku: SKU:P014588
+category: Drills & Bits

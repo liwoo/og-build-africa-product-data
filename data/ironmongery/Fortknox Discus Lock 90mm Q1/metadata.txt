@@ -1,0 +1,3 @@
+product-name: Fortknox Discus Lock 90mm Q:1
+sku: SKU:P020350
+category: Ironmongery

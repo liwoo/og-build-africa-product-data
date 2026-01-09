@@ -1,0 +1,3 @@
+product-name: Lego Fire Ladder Truck 60280 City Freya Mccloud
+sku: SKU:P021349
+category: Toys

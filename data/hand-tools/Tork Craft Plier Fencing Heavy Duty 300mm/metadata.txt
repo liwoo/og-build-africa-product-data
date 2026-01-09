@@ -1,0 +1,3 @@
+product-name: Tork Craft Plier Fencing Heavy Duty 300mm
+sku: SKU:P014645
+category: Hand Tools

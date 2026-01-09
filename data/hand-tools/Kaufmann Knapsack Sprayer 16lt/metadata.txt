@@ -1,0 +1,3 @@
+product-name: Kaufmann Knapsack Sprayer 16lt
+sku: SKU:P000311
+category: Outdoor & Gardening

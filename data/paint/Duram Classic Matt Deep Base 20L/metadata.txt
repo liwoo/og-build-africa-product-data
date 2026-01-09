@@ -1,0 +1,3 @@
+product-name: Duram Classic Matt Deep Base 20L
+sku: SKU:P018002
+category: Paint

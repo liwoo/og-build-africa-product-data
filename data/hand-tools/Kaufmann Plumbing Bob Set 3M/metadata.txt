@@ -1,0 +1,3 @@
+product-name: Kaufmann Plumbing Bob Set 3M
+sku: SKU:P000350
+category: Hand Tools

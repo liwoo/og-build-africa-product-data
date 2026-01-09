@@ -1,0 +1,3 @@
+product-name: Kaufmann Ruler Steel  600mm
+sku: SKU:P000677
+category: Hand Tools

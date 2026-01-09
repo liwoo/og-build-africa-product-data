@@ -1,0 +1,3 @@
+product-name: Big Bulid PVC Downpipe Shoe
+sku: SKU:P002315
+category: Plumbing

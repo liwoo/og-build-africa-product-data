@@ -1,0 +1,3 @@
+product-name: Sellotape 100gms
+sku: SKU:P012764
+category: Adhesives

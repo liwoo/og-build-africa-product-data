@@ -1,0 +1,3 @@
+product-name: Academy Platform Broom 460mm Synthetic
+sku: SKU:P001426
+category: Paint

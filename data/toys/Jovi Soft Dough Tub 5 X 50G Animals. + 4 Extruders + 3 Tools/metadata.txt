@@ -1,0 +1,3 @@
+product-name: Jovi Soft Dough Tub 5 X 50G Animals. + 4 Extruders + 3 Tools
+sku: SKU:P008378
+category: Toys

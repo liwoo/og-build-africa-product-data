@@ -1,0 +1,3 @@
+product-name: Trap White P 40x40mm (50mm pvc out)
+sku: SKU:P017008
+category: Plumbing

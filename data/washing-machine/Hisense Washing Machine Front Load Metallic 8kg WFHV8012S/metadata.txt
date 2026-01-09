@@ -1,0 +1,3 @@
+product-name: Hisense Washing Machine Front Load Metallic 8kg WFHV8012S
+sku: SKU:P018995
+category: Appliances

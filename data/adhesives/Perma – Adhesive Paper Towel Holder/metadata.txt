@@ -1,0 +1,3 @@
+product-name: Perma – Adhesive Paper Towel Holder
+sku: SKU:P009372
+category: Adhesives

@@ -1,0 +1,3 @@
+product-name: Salton Microwave Manual 20l SMA20L
+sku: SKU:P023403
+category: Appliances

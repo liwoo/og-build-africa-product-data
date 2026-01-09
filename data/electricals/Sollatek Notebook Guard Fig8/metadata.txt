@@ -1,0 +1,3 @@
+product-name: Sollatek Notebook Guard Fig8
+sku: SKU:P004170
+category: Electricals

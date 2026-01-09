@@ -1,0 +1,3 @@
+product-name: Karcher Floor Cleaner 5 (Fc5)  400 Watts
+sku: SKU:P007443
+category: Automotives

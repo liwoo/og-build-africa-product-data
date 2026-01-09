@@ -1,0 +1,3 @@
+product-name: Kaufmann Side Cutter Pliers Heavy Duty 200mm
+sku: SKU:P000403
+category: Hand Tools

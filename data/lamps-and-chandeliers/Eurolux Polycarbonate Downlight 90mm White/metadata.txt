@@ -1,0 +1,3 @@
+product-name: Eurolux Polycarbonate Downlight 90mm White
+sku: SKU:P022890
+category: Lights

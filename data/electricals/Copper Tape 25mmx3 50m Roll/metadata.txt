@@ -1,0 +1,3 @@
+product-name: Copper Tape 25mmx3 50m Roll
+sku: SKU:P003241
+category: Electricals

@@ -1,0 +1,3 @@
+product-name: Crayola 3 Mini Kids Scissors
+sku: SKU:P008702
+category: Toys

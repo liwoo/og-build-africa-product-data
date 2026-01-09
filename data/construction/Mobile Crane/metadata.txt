@@ -1,0 +1,3 @@
+product-name: Mobile Crane
+sku: SKU:P001759
+category: Construction

@@ -1,0 +1,3 @@
+product-name: Upper Edge Polystyrene Tile  #2000 Beige Agate
+sku: SKU:P011604
+category: Tiles

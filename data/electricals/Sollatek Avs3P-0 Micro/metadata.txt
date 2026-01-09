@@ -1,0 +1,3 @@
+product-name: Sollatek Avs3P-0 Micro
+sku: SKU:P004158
+category: Electricals

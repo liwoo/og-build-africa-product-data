@@ -1,0 +1,3 @@
+product-name: Midea Fan Stand Fan FS40-15FR
+sku: SKU:P021836
+category: Fans & Heaters

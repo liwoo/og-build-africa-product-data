@@ -1,0 +1,3 @@
+product-name: Brilliant Extention Reel Roller
+sku: SKU:P002442
+category: Electricals

@@ -1,0 +1,3 @@
+product-name: GAV Hose Adaptor 1/4  x  8mm Female
+sku: SKU:P018843
+category: Pneumatics

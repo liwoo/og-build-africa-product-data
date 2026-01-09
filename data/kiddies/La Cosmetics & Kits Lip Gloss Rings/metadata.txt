@@ -1,0 +1,3 @@
+product-name: La Cosmetics & Kits Lip Gloss Rings
+sku: SKU:P021614
+category: Toys

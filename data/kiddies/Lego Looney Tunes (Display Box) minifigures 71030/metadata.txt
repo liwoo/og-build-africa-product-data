@@ -1,0 +1,3 @@
+product-name: Lego Looney Tunes (Display Box) minifigures 71030
+sku: SKU:P021357
+category: Toys

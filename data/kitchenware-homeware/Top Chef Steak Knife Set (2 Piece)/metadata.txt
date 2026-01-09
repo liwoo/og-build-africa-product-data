@@ -1,0 +1,3 @@
+product-name: Top Chef Steak Knife Set (2 Piece)
+sku: SKU:P006559
+category: Homeware

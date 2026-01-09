@@ -1,0 +1,3 @@
+product-name: Prestige Nylon Soup Ladle
+sku: SKU:P009527
+category: Homeware

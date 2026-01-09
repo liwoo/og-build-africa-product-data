@@ -1,0 +1,3 @@
+product-name: Pyrex Bowl 3L
+sku: SKU:P022728
+category: Homeware

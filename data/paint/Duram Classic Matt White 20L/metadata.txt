@@ -1,0 +1,3 @@
+product-name: Duram Classic Matt White 20L
+sku: SKU:P017996
+category: Paint

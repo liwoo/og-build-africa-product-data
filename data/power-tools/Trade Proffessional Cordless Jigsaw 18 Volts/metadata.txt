@@ -1,0 +1,3 @@
+product-name: Trade Proffessional Cordless Jigsaw 18 Volts
+sku: SKU:P007974
+category: Power Tools

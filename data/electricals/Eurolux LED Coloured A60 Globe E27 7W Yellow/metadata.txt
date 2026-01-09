@@ -1,0 +1,3 @@
+product-name: Eurolux LED Coloured A60 Globe E27 7W Yellow
+sku: SKU:P022147
+category: Electricals

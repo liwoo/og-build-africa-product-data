@@ -1,0 +1,3 @@
+product-name: Tidar Axial Fan 172X150 220V
+sku: SKU:P002411
+category: Electricals

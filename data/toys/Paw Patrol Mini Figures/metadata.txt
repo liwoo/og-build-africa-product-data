@@ -1,0 +1,3 @@
+product-name: Paw Patrol Mini Figures
+sku: SKU:P013445
+category: Toys

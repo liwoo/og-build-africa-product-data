@@ -1,0 +1,3 @@
+product-name: Addis Electrostatic Dazzle Duster
+sku: SKU:P013855
+category: Plasticware

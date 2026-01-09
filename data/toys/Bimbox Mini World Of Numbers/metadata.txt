@@ -1,0 +1,3 @@
+product-name: Bimbox Mini World Of Numbers
+sku: SKU:P021678
+category: Toys

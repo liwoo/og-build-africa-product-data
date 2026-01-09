@@ -1,0 +1,3 @@
+product-name: Eurolux 10 Solar Bulb String Light
+sku: SKU:P022177
+category: Electricals

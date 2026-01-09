@@ -1,0 +1,3 @@
+product-name: Duram Roofkote C/Tech Amazon Grn 20L
+sku: SKU:P018383
+category: Paint

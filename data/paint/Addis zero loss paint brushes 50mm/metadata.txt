@@ -1,0 +1,3 @@
+product-name: Addis zero loss paint brushes 50mm
+sku: SKU:P013993
+category: Paint

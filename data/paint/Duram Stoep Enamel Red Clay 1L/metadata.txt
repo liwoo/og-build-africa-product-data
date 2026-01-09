@@ -1,0 +1,3 @@
+product-name: Duram Stoep Enamel Red Clay 1L
+sku: SKU:P018277
+category: Paint

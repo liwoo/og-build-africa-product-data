@@ -1,0 +1,3 @@
+product-name: Lego Technic Dragster
+sku: SKU:P001514
+category: Toys

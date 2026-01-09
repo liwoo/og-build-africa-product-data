@@ -1,0 +1,3 @@
+product-name: Kaufmann Tile Cutter Combination Plier
+sku: SKU:P000484
+category: Hand Tools

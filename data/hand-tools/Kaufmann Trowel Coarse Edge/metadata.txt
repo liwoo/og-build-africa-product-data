@@ -1,0 +1,3 @@
+product-name: Kaufmann Trowel Coarse Edge
+sku: SKU:P000501
+category: Hand Tools

@@ -1,0 +1,3 @@
+product-name: Eurolux Day/Night Switch 25 Amp Blue Colour
+sku: SKU:P022201
+category: Lights

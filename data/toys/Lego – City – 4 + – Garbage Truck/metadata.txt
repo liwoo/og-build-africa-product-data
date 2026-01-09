@@ -1,0 +1,3 @@
+product-name: Lego – City – 4 + – Garbage Truck
+sku: SKU:P001764
+category: Toys

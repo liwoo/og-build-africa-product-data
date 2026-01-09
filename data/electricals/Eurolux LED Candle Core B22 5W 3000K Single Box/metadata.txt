@@ -1,0 +1,3 @@
+product-name: Eurolux LED Candle Core B22 5W 3000K Single Box
+sku: SKU:P022125
+category: Electricals

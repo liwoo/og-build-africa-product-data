@@ -1,0 +1,3 @@
+product-name: Tork Craft High Speed Steel Tap 14 X 1.50mm Carded
+sku: SKU:P014563
+category: Fasteners

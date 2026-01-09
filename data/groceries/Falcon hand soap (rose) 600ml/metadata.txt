@@ -1,0 +1,3 @@
+product-name: Falcon hand soap (rose) 600ml
+sku: SKU:P023931
+category: Groceries

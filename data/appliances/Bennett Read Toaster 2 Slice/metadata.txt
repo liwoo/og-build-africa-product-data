@@ -1,0 +1,3 @@
+product-name: Bennett Read Toaster 2 Slice
+sku: SKU:P023417
+category: Appliances

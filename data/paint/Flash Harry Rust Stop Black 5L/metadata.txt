@@ -1,0 +1,3 @@
+product-name: Flash Harry Rust Stop Black 5L
+sku: SKU:P013247
+category: Paint

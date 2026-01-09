@@ -1,0 +1,3 @@
+product-name: Tork Craft Chassis – Screw – Sheet Metal Punch 20mm
+sku: SKU:P014169
+category: Fasteners

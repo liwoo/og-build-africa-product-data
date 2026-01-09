@@ -1,0 +1,3 @@
+product-name: Sellotape Packaging  Clear Tape  48mmx50 Metres
+sku: SKU:P012768
+category: Adhesives

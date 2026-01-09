@@ -1,0 +1,3 @@
+product-name: Academy Paint Brush Handy  12mm
+sku: SKU:P001390
+category: Adhesives

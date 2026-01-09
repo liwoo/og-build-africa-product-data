@@ -1,0 +1,3 @@
+product-name: Gedore Pipe Wrench Sv-Model 1 Inch 1.320mm
+sku: SKU:P016849
+category: Hand Tools

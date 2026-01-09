@@ -1,0 +1,3 @@
+product-name: Kaufmann Utility Knife Blades 10 Piece
+sku: SKU:P000520
+category: Hand Tools

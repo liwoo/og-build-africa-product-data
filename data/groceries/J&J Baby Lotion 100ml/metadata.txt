@@ -1,0 +1,3 @@
+product-name: J&J Baby Lotion 100ml
+sku: SKU:P019229
+category: Groceries

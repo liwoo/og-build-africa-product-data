@@ -1,0 +1,3 @@
+product-name: Herschell Wash & Wax – 750ml
+sku: SKU:P013334
+category: Automotives

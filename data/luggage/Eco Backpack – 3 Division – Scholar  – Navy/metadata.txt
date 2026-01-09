@@ -1,0 +1,3 @@
+product-name: Eco Backpack – 3 Division – Scholar  – Navy
+sku: SKU:P001139
+category: Luggage

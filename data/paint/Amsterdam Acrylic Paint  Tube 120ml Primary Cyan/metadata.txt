@@ -1,0 +1,3 @@
+product-name: Amsterdam Acrylic Paint  Tube 120ml Primary Cyan
+sku: SKU:P012643
+category: Paint

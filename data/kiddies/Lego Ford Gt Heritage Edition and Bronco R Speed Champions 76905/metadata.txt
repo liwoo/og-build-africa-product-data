@@ -1,0 +1,3 @@
+product-name: Lego Ford Gt Heritage Edition and Bronco R Speed Champions 76905
+sku: SKU:P021380
+category: Toys

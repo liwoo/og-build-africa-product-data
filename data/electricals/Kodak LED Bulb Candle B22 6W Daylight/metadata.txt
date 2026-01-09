@@ -1,0 +1,3 @@
+product-name: Kodak LED Bulb Candle B22 6W Daylight
+sku: SKU:P022612
+category: Electricals

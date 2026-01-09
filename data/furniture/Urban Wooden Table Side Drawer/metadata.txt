@@ -1,0 +1,3 @@
+product-name: Urban Wooden Table Side Drawer
+sku: SKU:P023328
+category: Furniture

@@ -1,0 +1,3 @@
+product-name: Zingo Scooter Blue New X100
+sku: SKU:P023442
+category: Scooters

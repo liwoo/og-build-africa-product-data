@@ -1,0 +1,3 @@
+product-name: Trade Proffessional Battery 18V 2000Mah
+sku: SKU:P007957
+category: Power Tools

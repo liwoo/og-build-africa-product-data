@@ -1,0 +1,3 @@
+product-name: Veto weatherproof fitting 4Ft twin
+sku: SKU:P004349
+category: Electricals

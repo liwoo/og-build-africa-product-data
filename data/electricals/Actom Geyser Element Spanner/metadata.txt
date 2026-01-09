@@ -1,0 +1,3 @@
+product-name: Actom Geyser Element Spanner
+sku: SKU:P017192
+category: Electricals

@@ -1,0 +1,3 @@
+product-name: Kaufmann Oil Filter Wrench Chain Type
+sku: SKU:P000321
+category: Hand Tools

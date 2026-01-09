@@ -1,0 +1,3 @@
+product-name: Klingspor Ps 30 D Rolls 70X50000 mm Grain 60
+sku: SKU:P023071
+category: Abrasives

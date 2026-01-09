@@ -1,0 +1,3 @@
+product-name: Wynn’S Big Red Car Wash 1 Litre
+sku: SKU:P015295
+category: Automotives

@@ -1,0 +1,3 @@
+product-name: Pr VTech Spin & Learn Color Flash
+sku: SKU:P009640
+category: Toys

@@ -1,0 +1,3 @@
+product-name: Crayola 12 Half Length Colour Pencils
+sku: SKU:P008697
+category: Toys

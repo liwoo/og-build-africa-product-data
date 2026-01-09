@@ -1,0 +1,3 @@
+product-name: Gav Connector – German – 1/4  -Female
+sku: SKU:P014220
+category: Pneumatics

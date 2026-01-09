@@ -1,0 +1,3 @@
+product-name: Duram Flexiwall Clear Base 20L
+sku: SKU:P018073
+category: Paint

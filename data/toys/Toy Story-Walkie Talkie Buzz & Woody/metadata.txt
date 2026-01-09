@@ -1,0 +1,3 @@
+product-name: Toy Story-Walkie Talkie Buzz & Woody
+sku: SKU:P021666
+category: Toys

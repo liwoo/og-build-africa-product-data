@@ -1,0 +1,3 @@
+product-name: Croxley 154mm Plastic Cutter
+sku: SKU:P012652
+category: Stationery

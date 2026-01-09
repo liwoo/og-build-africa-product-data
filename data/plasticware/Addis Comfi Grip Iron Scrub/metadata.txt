@@ -1,0 +1,3 @@
+product-name: Addis Comfi Grip Iron Scrub
+sku: SKU:P013828
+category: Plasticware

@@ -1,0 +1,3 @@
+product-name: Hp Gaming Kb + Mouse Combo Km100
+sku: SKU:P021817
+category: Computers & Printers

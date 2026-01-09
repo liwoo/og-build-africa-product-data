@@ -1,0 +1,3 @@
+product-name: Tidar Axial Cooling Fan 80X25
+sku: SKU:P002413
+category: Electricals

@@ -1,0 +1,3 @@
+product-name: Nescafe Ricoffy 100g
+sku: SKU:P021024
+category: Homeware

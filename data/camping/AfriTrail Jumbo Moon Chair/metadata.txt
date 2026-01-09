@@ -1,0 +1,3 @@
+product-name: AfriTrail Jumbo Moon Chair
+sku: SKU:P012523
+category: Outdoor & Gardening

@@ -1,0 +1,3 @@
+product-name: Prestige  Plastic Wine Pourer & Bottle Stopper
+sku: SKU:P009581
+category: Homeware

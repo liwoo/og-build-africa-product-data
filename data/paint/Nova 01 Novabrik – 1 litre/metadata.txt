@@ -1,0 +1,3 @@
+product-name: Nova 01 Novabrik – 1 litre
+sku: SKU:P009753
+category: Paint

@@ -1,0 +1,3 @@
+product-name: Paw Patrol Boys Sunnies & Wallet Set
+sku: SKU:P002038
+category: Toys

@@ -1,0 +1,3 @@
+product-name: Prestige Can King With Corkscrew
+sku: SKU:P009482
+category: Fasteners

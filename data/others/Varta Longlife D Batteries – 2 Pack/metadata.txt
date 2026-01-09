@@ -1,0 +1,3 @@
+product-name: Varta Longlife D Batteries – 2 Pack
+sku: SKU:P013115
+category: Others

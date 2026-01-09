@@ -1,0 +1,3 @@
+product-name: Croxley  Create Chalkboard/ Whiteboard A4
+sku: SKU:P012664
+category: Stationery

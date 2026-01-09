@@ -1,0 +1,3 @@
+product-name: Academy Paint Brush Ivory  75mm
+sku: SKU:P001443
+category: Paint

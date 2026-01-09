@@ -1,0 +1,3 @@
+product-name: Tork Craft Plier Mini Side Cutter 120mm
+sku: SKU:P014655
+category: Hand Tools

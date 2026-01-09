@@ -1,0 +1,3 @@
+product-name: Kodak LED Bulb Globe E27 15W Warm Glow
+sku: SKU:P022625
+category: Electricals

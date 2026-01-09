@@ -1,0 +1,3 @@
+product-name: Lego Magical Funfair Stalls Friends 41687
+sku: SKU:P021335
+category: Toys

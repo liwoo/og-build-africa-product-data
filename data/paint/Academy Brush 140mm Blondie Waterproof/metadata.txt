@@ -1,0 +1,3 @@
+product-name: Academy Brush 140mm Blondie Waterproof
+sku: SKU:P001391
+category: Paint

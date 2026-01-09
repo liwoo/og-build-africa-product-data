@@ -1,0 +1,3 @@
+product-name: Whizzy Activity Rattle
+sku: SKU:P008728
+category: Toys

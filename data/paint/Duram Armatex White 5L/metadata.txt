@@ -1,0 +1,3 @@
+product-name: Duram Armatex White 5L
+sku: SKU:P018130
+category: Paint

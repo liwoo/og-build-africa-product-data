@@ -1,0 +1,3 @@
+product-name: Lego Duplo Police Bike
+sku: SKU:P001551
+category: Toys

@@ -1,0 +1,3 @@
+product-name: Kodak LED Bulb Golf B22 3W Warm Glow
+sku: SKU:P022628
+category: Electricals

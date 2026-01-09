@@ -1,0 +1,3 @@
+product-name: Kaufmann School Driver Insulated Phillips Ph2X100mm
+sku: SKU:P000368
+category: Hand Tools

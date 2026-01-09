@@ -1,0 +1,3 @@
+product-name: Kaufmann Building Line 70Lb 0.85x100mm
+sku: SKU:P000261
+category: Hand Tools

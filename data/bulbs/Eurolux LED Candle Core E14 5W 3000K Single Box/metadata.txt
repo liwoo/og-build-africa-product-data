@@ -1,0 +1,3 @@
+product-name: Eurolux LED Candle Core E14 5W 3000K Single Box
+sku: SKU:P022127
+category: Electricals

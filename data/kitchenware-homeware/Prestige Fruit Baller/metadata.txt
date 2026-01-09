@@ -1,0 +1,3 @@
+product-name: Prestige Fruit Baller
+sku: SKU:P009505
+category: Homeware

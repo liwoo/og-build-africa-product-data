@@ -1,0 +1,3 @@
+product-name: Bosch Circular Saw – Gks 190
+sku: SKU:P015731
+category: Power Tools

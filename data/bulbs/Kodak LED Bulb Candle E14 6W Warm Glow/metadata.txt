@@ -1,0 +1,3 @@
+product-name: Kodak LED Bulb Candle E14 6W Warm Glow
+sku: SKU:P022616
+category: Electricals

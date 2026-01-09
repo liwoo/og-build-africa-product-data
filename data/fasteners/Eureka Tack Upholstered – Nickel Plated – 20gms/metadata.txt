@@ -1,0 +1,3 @@
+product-name: Eureka Tack Upholstered – Nickel Plated – 20gms
+sku: SKU:P005686
+category: Fasteners

@@ -1,0 +1,3 @@
+product-name: Mackie Padlock Iron Medium Heavy 32mm
+sku: SKU:P007187
+category: Ironmongery

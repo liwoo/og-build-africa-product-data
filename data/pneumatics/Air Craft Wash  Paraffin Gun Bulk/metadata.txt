@@ -1,0 +1,3 @@
+product-name: Air Craft Wash / Paraffin Gun Bulk
+sku: SKU:P015100
+category: Pneumatics

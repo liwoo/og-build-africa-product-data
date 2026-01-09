@@ -1,0 +1,3 @@
+product-name: Instaglam Dolls Assorted
+sku: SKU:P021550
+category: Toys

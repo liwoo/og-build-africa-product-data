@@ -1,0 +1,3 @@
+product-name: GAV Socket 1/8 x 1/8 F/F
+sku: SKU:P018838
+category: Pneumatics

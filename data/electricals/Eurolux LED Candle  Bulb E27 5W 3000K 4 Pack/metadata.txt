@@ -1,0 +1,3 @@
+product-name: Eurolux LED Candle  Bulb E27 5W 3000K 4 Pack
+sku: SKU:P022136
+category: Electricals

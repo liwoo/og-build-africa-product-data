@@ -1,0 +1,3 @@
+product-name: Prestige Non-Scratch Serving Solid Spoon
+sku: SKU:P009561
+category: Homeware

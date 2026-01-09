@@ -1,0 +1,3 @@
+product-name: Cobra Paw
+sku: SKU:P021415
+category: Groceries

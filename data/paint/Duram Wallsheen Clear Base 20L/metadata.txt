@@ -1,0 +1,3 @@
+product-name: Duram Wallsheen Clear Base 20L
+sku: SKU:P018118
+category: Paint

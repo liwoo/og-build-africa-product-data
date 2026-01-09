@@ -1,0 +1,3 @@
+product-name: Kaufmann Bench Vice Eng 100mm
+sku: SKU:P000251
+category: Hand Tools

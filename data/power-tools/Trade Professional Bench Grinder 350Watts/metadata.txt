@@ -1,0 +1,3 @@
+product-name: Trade Professional Bench Grinder 350Watts
+sku: SKU:P000087
+category: Power Tools

@@ -1,0 +1,3 @@
+product-name: Tork Craft Hole Saw HSS 18mm
+sku: SKU:P014511
+category: Blades

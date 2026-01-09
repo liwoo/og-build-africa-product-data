@@ -1,0 +1,3 @@
+product-name: Tork Craft Back Saw 300mm 12 Teeth Per Inch 0.7mm Temp Blade Abs Handle
+sku: SKU:P014111
+category: Blades

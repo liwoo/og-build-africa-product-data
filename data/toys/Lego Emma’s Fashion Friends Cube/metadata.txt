@@ -1,0 +1,3 @@
+product-name: Lego Emma’s Fashion Friends Cube
+sku: SKU:P021328
+category: Toys

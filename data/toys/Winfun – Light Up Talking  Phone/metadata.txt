@@ -1,0 +1,3 @@
+product-name: Winfun – Light Up Talking  Phone
+sku: SKU:P008740
+category: Toys

@@ -1,0 +1,3 @@
+product-name: Othello Classic Game
+sku: SKU:P013440
+category: Toys

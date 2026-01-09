@@ -1,0 +1,3 @@
+product-name: Copper Tubing 3/8”
+sku: SKU:P003249
+category: Pneumatics

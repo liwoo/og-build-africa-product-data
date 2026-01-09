@@ -1,0 +1,3 @@
+product-name: Tork Craft Pipe De-Burring Reamer HSS 0-35mm
+sku: SKU:P014631
+category: Hand Tools

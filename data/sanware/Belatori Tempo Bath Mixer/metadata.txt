@@ -1,0 +1,3 @@
+product-name: Belatori Tempo Bath Mixer
+sku: SKU:P000196
+category: Sanware

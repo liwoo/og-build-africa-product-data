@@ -1,0 +1,3 @@
+product-name: Bosch Professional Charger/Charging Station – Gax 18V-30 – 1600A011A9
+sku: SKU:P017027
+category: Power Tools

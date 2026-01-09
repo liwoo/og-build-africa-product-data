@@ -1,0 +1,3 @@
+product-name: Lego Mickey Mouse & Minnie Mouse Buildable 43179
+sku: SKU:P021344
+category: Toys

@@ -1,0 +1,3 @@
+product-name: Prestige Nylon Spaghetti Tong
+sku: SKU:P009533
+category: Homeware

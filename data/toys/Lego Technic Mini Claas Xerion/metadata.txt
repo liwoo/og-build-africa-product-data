@@ -1,0 +1,3 @@
+product-name: Lego Technic Mini Claas Xerion
+sku: SKU:P001541
+category: Toys

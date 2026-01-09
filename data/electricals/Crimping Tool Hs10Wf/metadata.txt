@@ -1,0 +1,3 @@
+product-name: Crimping Tool Hs10Wf
+sku: SKU:P003255
+category: Electricals

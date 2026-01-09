@@ -1,0 +1,3 @@
+product-name: Paw Patrol Girls Super Shades
+sku: SKU:P002048
+category: Toys

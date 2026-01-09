@@ -1,0 +1,3 @@
+product-name: MegaMaster Family Braai
+sku: SKU:P025571
+category: Braai

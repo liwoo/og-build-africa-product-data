@@ -1,0 +1,3 @@
+product-name: Eurolux LED Golfball Core E27 5W 3000K Single Box
+sku: SKU:P022129
+category: Electricals

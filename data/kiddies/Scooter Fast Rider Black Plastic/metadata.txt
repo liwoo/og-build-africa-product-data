@@ -1,0 +1,3 @@
+product-name: Scooter Fast Rider Black Plastic
+sku: SKU:P027236
+category: Toys

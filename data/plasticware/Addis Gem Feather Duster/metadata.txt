@@ -1,0 +1,3 @@
+product-name: Addis Gem Feather Duster
+sku: SKU:P013873
+category: Plasticware

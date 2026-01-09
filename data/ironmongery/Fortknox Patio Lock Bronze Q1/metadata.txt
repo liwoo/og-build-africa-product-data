@@ -1,0 +1,3 @@
+product-name: Fortknox Patio Lock Bronze Q:1
+sku: SKU:P020393
+category: Ironmongery

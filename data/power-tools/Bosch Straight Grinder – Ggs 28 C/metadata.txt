@@ -1,0 +1,3 @@
+product-name: Bosch Straight Grinder – Ggs 28 C
+sku: SKU:P015706
+category: Power Tools

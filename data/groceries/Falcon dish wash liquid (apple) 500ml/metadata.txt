@@ -1,0 +1,3 @@
+product-name: Falcon dish wash liquid (apple) 500ml
+sku: SKU:P023932
+category: Groceries

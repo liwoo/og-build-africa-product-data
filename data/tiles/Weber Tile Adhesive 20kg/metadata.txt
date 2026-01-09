@@ -1,0 +1,3 @@
+product-name: Weber Tile Adhesive 20kg
+sku: SKU:P011381
+category: Tiles

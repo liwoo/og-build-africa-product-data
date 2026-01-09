@@ -1,0 +1,3 @@
+product-name: Kaufmann Pliers 3 Piece Set Soft Handle
+sku: SKU:P000332
+category: Hand Tools

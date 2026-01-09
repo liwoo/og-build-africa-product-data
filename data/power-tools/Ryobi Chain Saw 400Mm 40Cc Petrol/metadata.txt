@@ -1,0 +1,3 @@
+product-name: Ryobi Chain Saw 400Mm 40Cc Petrol
+sku: SKU:P026677
+category: Power Tools

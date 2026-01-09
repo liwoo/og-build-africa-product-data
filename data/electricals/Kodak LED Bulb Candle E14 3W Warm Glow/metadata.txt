@@ -1,0 +1,3 @@
+product-name: Kodak LED Bulb Candle E14 3W Warm Glow
+sku: SKU:P022614
+category: Electricals

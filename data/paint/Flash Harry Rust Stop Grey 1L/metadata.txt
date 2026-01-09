@@ -1,0 +1,3 @@
+product-name: Flash Harry Rust Stop Grey 1L
+sku: SKU:P013250
+category: Paint

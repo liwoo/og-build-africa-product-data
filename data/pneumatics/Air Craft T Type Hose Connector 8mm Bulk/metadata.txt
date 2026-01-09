@@ -1,0 +1,3 @@
+product-name: Air Craft T Type Hose Connector 8mm Bulk
+sku: SKU:P015014
+category: Pneumatics

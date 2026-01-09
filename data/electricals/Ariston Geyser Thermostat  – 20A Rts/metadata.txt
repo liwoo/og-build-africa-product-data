@@ -1,0 +1,3 @@
+product-name: Ariston Geyser Thermostat  – 20A Rts
+sku: SKU:P001133
+category: Electricals

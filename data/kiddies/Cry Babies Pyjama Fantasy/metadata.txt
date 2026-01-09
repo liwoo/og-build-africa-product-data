@@ -1,0 +1,3 @@
+product-name: Cry Babies Pyjama Fantasy
+sku: SKU:P021622
+category: Toys

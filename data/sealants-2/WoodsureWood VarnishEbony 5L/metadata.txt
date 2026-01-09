@@ -1,0 +1,3 @@
+product-name: Woodsure:Wood Varnish:Ebony 5L
+sku: SKU:P009707
+category: Sealants

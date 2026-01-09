@@ -1,0 +1,3 @@
+product-name: Raleigh Trail Junior Boys Helmet
+sku: SKU:P015763
+category: Toys

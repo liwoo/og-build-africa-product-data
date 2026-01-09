@@ -1,0 +1,3 @@
+product-name: Saint Gobain  Isover-Aerolite 10M x 1.2M x 50mm
+sku: SKU:P017282
+category: Construction

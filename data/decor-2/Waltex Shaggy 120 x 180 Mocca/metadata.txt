@@ -1,0 +1,3 @@
+product-name: Waltex Shaggy 120 x 180 Mocca
+sku: SKU:P021284
+category: Carpets

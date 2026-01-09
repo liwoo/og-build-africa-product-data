@@ -1,0 +1,3 @@
+product-name: GAV Extension 1/8 x 1/8 x 36 x 42
+sku: SKU:P018847
+category: Plumbing

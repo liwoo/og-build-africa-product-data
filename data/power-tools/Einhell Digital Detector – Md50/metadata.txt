@@ -1,0 +1,3 @@
+product-name: Einhell Digital Detector – Md50
+sku: SKU:P017797
+category: Power Tools

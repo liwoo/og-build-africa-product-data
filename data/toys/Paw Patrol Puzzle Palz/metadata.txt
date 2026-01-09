@@ -1,0 +1,3 @@
+product-name: Paw Patrol Puzzle Palz
+sku: SKU:P021652
+category: Kiddies

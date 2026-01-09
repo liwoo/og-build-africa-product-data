@@ -1,0 +1,3 @@
+product-name: Frozen Sunglasses
+sku: SKU:P002026
+category: Toys

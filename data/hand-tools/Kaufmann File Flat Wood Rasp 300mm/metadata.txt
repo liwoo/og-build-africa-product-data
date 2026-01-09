@@ -1,0 +1,3 @@
+product-name: Kaufmann File Flat Wood Rasp 300mm
+sku: SKU:P000285
+category: Hand Tools

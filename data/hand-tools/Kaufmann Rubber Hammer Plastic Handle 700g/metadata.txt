@@ -1,0 +1,3 @@
+product-name: Kaufmann Rubber Hammer Plastic Handle 700g
+sku: SKU:P000364
+category: Hand Tools

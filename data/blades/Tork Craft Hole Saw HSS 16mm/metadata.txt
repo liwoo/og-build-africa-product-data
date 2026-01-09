@@ -1,0 +1,3 @@
+product-name: Tork Craft Hole Saw HSS 16mm
+sku: SKU:P014509
+category: Blades

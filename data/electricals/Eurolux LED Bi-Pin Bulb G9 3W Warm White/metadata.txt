@@ -1,0 +1,3 @@
+product-name: Eurolux LED Bi-Pin Bulb G9 3W Warm White
+sku: SKU:P022158
+category: Electricals

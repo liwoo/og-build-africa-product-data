@@ -1,0 +1,3 @@
+product-name: Alva Braai Tongs
+sku: SKU:P013087
+category: Outdoor & Gardening

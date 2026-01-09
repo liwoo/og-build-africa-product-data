@@ -1,0 +1,3 @@
+product-name: Handymans Methylated Spirits 750ml
+sku: SKU:P007271
+category: Paint

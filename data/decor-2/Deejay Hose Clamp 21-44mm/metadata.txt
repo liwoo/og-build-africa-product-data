@@ -1,0 +1,3 @@
+product-name: Deejay Hose Clamp 21-44mm
+sku: SKU:P002152
+category: Décor

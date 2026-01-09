@@ -1,0 +1,3 @@
+product-name: Kidzlabs Magnetic Intruder Alarm
+sku: SKU:P021388
+category: Toys

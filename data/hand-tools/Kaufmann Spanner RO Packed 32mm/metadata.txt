@@ -1,0 +1,3 @@
+product-name: Kaufmann Spanner R/O Packed 32mm
+sku: SKU:P000460
+category: Hand Tools

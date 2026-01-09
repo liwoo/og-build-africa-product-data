@@ -1,0 +1,3 @@
+product-name: ITD Outlet Elbow With Square Cover
+sku: SKU:P001257
+category: Plumbing

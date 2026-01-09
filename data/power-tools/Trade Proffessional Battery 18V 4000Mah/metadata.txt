@@ -1,0 +1,3 @@
+product-name: Trade Proffessional Battery 18V 4000Mah
+sku: SKU:P007959
+category: Power Tools

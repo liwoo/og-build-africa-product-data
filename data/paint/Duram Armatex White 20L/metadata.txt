@@ -1,0 +1,3 @@
+product-name: Duram Armatex White 20L
+sku: SKU:P018141
+category: Paint

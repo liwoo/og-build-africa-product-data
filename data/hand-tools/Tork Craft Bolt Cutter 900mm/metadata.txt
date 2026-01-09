@@ -1,0 +1,3 @@
+product-name: Tork Craft Bolt Cutter 900mm
+sku: SKU:P014159
+category: Hand Tools

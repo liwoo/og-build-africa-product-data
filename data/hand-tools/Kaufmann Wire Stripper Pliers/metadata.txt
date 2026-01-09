@@ -1,0 +1,3 @@
+product-name: Kaufmann Wire Stripper Pliers
+sku: SKU:P000533
+category: Hand Tools

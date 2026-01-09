@@ -1,0 +1,3 @@
+product-name: Hp Laptop Gw0056nia 4gb/1tb
+sku: SKU:P021818
+category: Computers & Printers

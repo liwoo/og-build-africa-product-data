@@ -1,0 +1,3 @@
+product-name: Eureka Drill Bit Masonry 20.0X150mm – 1 Qty
+sku: SKU:P004900
+category: Drills & Bits

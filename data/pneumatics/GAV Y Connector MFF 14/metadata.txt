@@ -1,0 +1,3 @@
+product-name: GAV Y Connector MFF 1/4
+sku: SKU:P018855
+category: Pneumatics

@@ -1,0 +1,3 @@
+product-name: Prestige Nylon Slotted Spoon
+sku: SKU:P009529
+category: Homeware

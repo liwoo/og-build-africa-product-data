@@ -1,0 +1,3 @@
+product-name: Silly Slippeez Dinosaur S
+sku: SKU:P022649
+category: Toys

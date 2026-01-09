@@ -1,0 +1,3 @@
+product-name: Fragram Concrete Mixer 120 Litre
+sku: SKU:P007973
+category: Construction

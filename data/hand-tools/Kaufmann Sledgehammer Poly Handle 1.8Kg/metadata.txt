@@ -1,0 +1,3 @@
+product-name: Kaufmann Sledgehammer Poly Handle 1.8Kg
+sku: SKU:P000407
+category: Hand Tools

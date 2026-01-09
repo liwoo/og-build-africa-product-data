@@ -1,0 +1,3 @@
+product-name: Kaufmann Tyrolean Flicker Machine
+sku: SKU:P000519
+category: Hand Tools

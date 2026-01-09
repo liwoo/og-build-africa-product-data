@@ -1,0 +1,3 @@
+product-name: Tork Craft Plier Needle Nose 120mm
+sku: SKU:P014656
+category: Hand Tools

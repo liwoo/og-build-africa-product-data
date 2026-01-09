@@ -1,0 +1,3 @@
+product-name: Eurolux Abs Bulkhead 270Mm White
+sku: SKU:P022087
+category: Lights

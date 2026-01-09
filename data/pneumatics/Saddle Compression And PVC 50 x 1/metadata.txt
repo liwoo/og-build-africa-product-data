@@ -1,0 +1,3 @@
+product-name: Saddle Compression And PVC 50 x 1
+sku: SKU:P017228
+category: Pneumatics

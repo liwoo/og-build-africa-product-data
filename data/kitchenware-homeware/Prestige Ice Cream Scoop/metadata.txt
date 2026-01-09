@@ -1,0 +1,3 @@
+product-name: Prestige Ice Cream Scoop
+sku: SKU:P009508
+category: Homeware

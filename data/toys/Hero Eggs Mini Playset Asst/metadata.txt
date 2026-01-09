@@ -1,0 +1,3 @@
+product-name: Hero Eggs Mini Playset Asst
+sku: SKU:P021642
+category: Toys

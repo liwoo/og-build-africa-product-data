@@ -1,0 +1,3 @@
+product-name: “Geepas Smart Stand Fan – Wi-Fi
+sku: SKU:P023042
+category: Appliances

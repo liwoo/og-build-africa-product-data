@@ -1,0 +1,3 @@
+product-name: Carrara Ink Jet Porcelain Mosaic 300x300m
+sku: SKU:P026590
+category: Tiles

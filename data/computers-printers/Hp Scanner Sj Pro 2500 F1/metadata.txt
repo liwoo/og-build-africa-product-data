@@ -1,0 +1,3 @@
+product-name: Hp Scanner Sj Pro 2500 F1
+sku: SKU:P021808
+category: Computers & Printers

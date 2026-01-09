@@ -1,0 +1,3 @@
+product-name: Zingo Scooter Pink New X100
+sku: SKU:P023443
+category: Scooters

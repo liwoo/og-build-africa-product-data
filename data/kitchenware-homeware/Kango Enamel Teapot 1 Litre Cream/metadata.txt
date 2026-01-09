@@ -1,0 +1,3 @@
+product-name: Kango Enamel Teapot 1 Litre Cream
+sku: SKU:P015960
+category: Homeware

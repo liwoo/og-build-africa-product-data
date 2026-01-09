@@ -1,0 +1,3 @@
+product-name: GAV Spray Gun For Rubberising With Lower Cup
+sku: SKU:P014986
+category: Pneumatics

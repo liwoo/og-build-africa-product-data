@@ -1,0 +1,3 @@
+product-name: Duram Stoep Enamel Black 5L
+sku: SKU:P018281
+category: Paint

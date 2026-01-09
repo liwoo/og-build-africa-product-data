@@ -1,0 +1,3 @@
+product-name: Kaufmann Ball Pein Hammer Wooden Handle 300G
+sku: SKU:P000247
+category: Hand Tools

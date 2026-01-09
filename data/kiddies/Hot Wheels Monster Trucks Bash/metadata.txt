@@ -1,0 +1,3 @@
+product-name: Hot Wheels Monster Trucks Bash
+sku: SKU:P021602
+category: Toys

@@ -1,0 +1,3 @@
+product-name: Economax 38mm L/Shackle Iron Pack
+sku: SKU:P000974
+category: Ironmongery

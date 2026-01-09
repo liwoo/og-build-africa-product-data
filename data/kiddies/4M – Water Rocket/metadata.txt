@@ -1,0 +1,3 @@
+product-name: 4M – Water Rocket
+sku: SKU:P008689
+category: Kiddies

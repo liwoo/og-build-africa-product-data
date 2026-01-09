@@ -1,0 +1,3 @@
+product-name: Kaufmann Vernier Nylon 150M
+sku: SKU:P000753
+category: Hand Tools

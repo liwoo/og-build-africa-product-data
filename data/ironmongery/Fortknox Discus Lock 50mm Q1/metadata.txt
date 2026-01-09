@@ -1,0 +1,3 @@
+product-name: Fortknox Discus Lock 50mm Q:1
+sku: SKU:P020362
+category: Ironmongery

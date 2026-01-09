@@ -1,0 +1,3 @@
+product-name: Eurolux Cossano Pendant 300mm White
+sku: SKU:P022903
+category: Lights

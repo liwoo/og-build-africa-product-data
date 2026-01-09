@@ -1,0 +1,3 @@
+product-name: Kaufmann Socket 1/2 Inch Drive 16mm
+sku: SKU:P000419
+category: Hand Tools

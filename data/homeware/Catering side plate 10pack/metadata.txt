@@ -1,0 +1,3 @@
+product-name: Catering side plate 10pack
+sku: SKU:P001656
+category: Homeware

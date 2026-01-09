@@ -1,0 +1,3 @@
+product-name: Mutton Cloth 1kg Clean x Packing
+sku: SKU:P023065
+category: Automotives

@@ -1,0 +1,3 @@
+product-name: Geepas LED Rechargeable Lantern GEFL4664
+sku: SKU:P023028
+category: Electricals

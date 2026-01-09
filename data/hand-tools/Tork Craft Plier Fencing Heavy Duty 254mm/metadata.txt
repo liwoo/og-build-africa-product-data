@@ -1,0 +1,3 @@
+product-name: Tork Craft Plier Fencing Heavy Duty 254mm
+sku: SKU:P014644
+category: Hand Tools

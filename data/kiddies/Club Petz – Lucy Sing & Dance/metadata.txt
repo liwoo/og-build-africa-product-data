@@ -1,0 +1,3 @@
+product-name: Club Petz – Lucy Sing & Dance
+sku: SKU:P021612
+category: Kiddies

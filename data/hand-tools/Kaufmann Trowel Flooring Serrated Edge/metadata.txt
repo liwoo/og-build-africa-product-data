@@ -1,0 +1,3 @@
+product-name: Kaufmann Trowel Flooring Serrated Edge
+sku: SKU:P000503
+category: Hand Tools

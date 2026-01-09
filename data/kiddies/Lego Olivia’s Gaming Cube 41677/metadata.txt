@@ -1,0 +1,3 @@
+product-name: Lego Olivia’s Gaming Cube 41677
+sku: SKU:P021327
+category: Toys

@@ -1,0 +1,3 @@
+product-name: Addis Rubber Broom
+sku: SKU:P013806
+category: Plasticware

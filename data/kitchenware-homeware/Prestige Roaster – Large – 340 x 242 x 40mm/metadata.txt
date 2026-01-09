@@ -1,0 +1,3 @@
+product-name: Prestige Roaster – Large – 340 x 242 x 40mm
+sku: SKU:P009515
+category: Homeware

@@ -1,0 +1,3 @@
+product-name: Lego Mos Eisley Cantina Star Wars 75290
+sku: SKU:P021361
+category: Toys

@@ -1,0 +1,3 @@
+product-name: Barbie Doll & Scooter
+sku: SKU:P021584
+category: Toys

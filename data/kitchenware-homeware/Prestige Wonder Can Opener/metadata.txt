@@ -1,0 +1,3 @@
+product-name: Prestige Wonder Can Opener
+sku: SKU:P009583
+category: Homeware

@@ -1,0 +1,3 @@
+product-name: Sollatek Notebook Guard Clover
+sku: SKU:P004169
+category: Electricals

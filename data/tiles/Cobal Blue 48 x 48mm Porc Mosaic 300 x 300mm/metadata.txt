@@ -1,0 +1,3 @@
+product-name: Cobal Blue 48 x 48mm Porc Mosaic 300 x 300mm
+sku: SKU:P011299
+category: Tiles

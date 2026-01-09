@@ -1,0 +1,3 @@
+product-name: Flash Harry – Rust Stop White  – 5L
+sku: SKU:P013255
+category: Paint

@@ -1,0 +1,3 @@
+product-name: Kodak LED Bulb Candle B22 6W Warm Glow
+sku: SKU:P022613
+category: Electricals

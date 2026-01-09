@@ -1,0 +1,3 @@
+product-name: Kellogggs All-Bran Flakes 1Kg
+sku: SKU:P019292
+category: Groceries

@@ -1,0 +1,3 @@
+product-name: Lego Medieval Blacksmith 21325
+sku: SKU:P021321
+category: Toys

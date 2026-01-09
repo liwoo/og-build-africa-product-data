@@ -1,0 +1,3 @@
+product-name: Crayola Jumbo Crayons 8’s
+sku: SKU:P008705
+category: Toys

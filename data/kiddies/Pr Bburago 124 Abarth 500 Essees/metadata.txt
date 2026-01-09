@@ -1,0 +1,3 @@
+product-name: Pr Bburago 1:24 Abarth 500 Essees
+sku: SKU:P021692
+category: Toys

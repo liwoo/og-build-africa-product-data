@@ -1,0 +1,3 @@
+product-name: GAV Taper Nipple 3/4 x 3/4 mm
+sku: SKU:P018835
+category: Pneumatics

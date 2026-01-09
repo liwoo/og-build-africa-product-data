@@ -1,0 +1,3 @@
+product-name: Academy Broom 375mm Synthetic Platform
+sku: SKU:P001416
+category: Paint

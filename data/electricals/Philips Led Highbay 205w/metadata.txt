@@ -1,0 +1,3 @@
+product-name: Philips Led Highbay 205w
+sku: SKU:P020770
+category: Electricals

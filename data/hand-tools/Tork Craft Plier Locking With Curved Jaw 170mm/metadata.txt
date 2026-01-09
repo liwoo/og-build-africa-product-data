@@ -1,0 +1,3 @@
+product-name: Tork Craft Plier Locking With Curved Jaw 170mm
+sku: SKU:P014647
+category: Hand Tools

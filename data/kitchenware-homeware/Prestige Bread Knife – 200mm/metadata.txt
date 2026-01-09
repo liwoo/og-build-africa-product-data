@@ -1,0 +1,3 @@
+product-name: Prestige Bread Knife – 200mm
+sku: SKU:P009480
+category: Homeware

@@ -1,0 +1,3 @@
+product-name: Lego – 6 x 6 – Volvo Articulated Hauler
+sku: SKU:P001761
+category: Toys

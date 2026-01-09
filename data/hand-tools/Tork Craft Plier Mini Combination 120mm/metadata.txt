@@ -1,0 +1,3 @@
+product-name: Tork Craft Plier Mini Combination 120mm
+sku: SKU:P014651
+category: Hand Tools

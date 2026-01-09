@@ -1,0 +1,3 @@
+product-name: Salton Panel Heater – SPH14
+sku: SKU:P023407
+category: Fans & Heaters

@@ -1,0 +1,3 @@
+product-name: Eurolux LED A60 Classic Core B22 9W 4000K Single Box
+sku: SKU:P022123
+category: Electricals

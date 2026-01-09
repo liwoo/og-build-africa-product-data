@@ -1,0 +1,3 @@
+product-name: Duram Armatex Linden Wood 5L
+sku: SKU:P018120
+category: Paint

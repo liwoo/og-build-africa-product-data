@@ -1,0 +1,3 @@
+product-name: Lego Andrea’s Swimming Cube 41671
+sku: SKU:P021331
+category: Toys

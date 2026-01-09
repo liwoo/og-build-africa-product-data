@@ -1,0 +1,3 @@
+product-name: Enamelware Mug 338ml
+sku: SKU:P012462
+category: Homeware

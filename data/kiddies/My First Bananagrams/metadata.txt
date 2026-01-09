@@ -1,0 +1,3 @@
+product-name: My First Bananagrams
+sku: SKU:P008715
+category: Toys

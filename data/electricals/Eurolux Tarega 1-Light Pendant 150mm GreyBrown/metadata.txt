@@ -1,0 +1,3 @@
+product-name: Eurolux Tarega 1-Light Pendant 150mm Grey/Brown
+sku: SKU:P025195
+category: Electricals

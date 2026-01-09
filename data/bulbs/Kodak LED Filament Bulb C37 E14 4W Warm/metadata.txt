@@ -1,0 +1,3 @@
+product-name: Kodak LED Filament Bulb C37 E14 4W Warm
+sku: SKU:P022636
+category: Electricals

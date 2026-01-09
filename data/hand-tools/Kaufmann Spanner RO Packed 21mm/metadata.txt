@@ -1,0 +1,3 @@
+product-name: Kaufmann Spanner R/O Packed 21mm
+sku: SKU:P000450
+category: Hand Tools

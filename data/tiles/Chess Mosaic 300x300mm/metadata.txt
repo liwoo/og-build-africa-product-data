@@ -1,0 +1,3 @@
+product-name: Chess Mosaic 300x300mm
+sku: SKU:P026589
+category: Tiles

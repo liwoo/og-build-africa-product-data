@@ -1,0 +1,3 @@
+product-name: Promax Aluminium Round Edge Trim 10mm x 2500mm
+sku: SKU:P008840
+category: Tiles

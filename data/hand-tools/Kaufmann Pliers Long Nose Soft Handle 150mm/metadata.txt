@@ -1,0 +1,3 @@
+product-name: Kaufmann Pliers Long Nose Soft Handle 150mm
+sku: SKU:P000346
+category: Hand Tools

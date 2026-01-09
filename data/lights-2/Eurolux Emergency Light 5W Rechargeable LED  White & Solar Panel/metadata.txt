@@ -1,0 +1,3 @@
+product-name: Eurolux Emergency Light 5W Rechargeable LED  White & Solar Panel
+sku: SKU:P022120
+category: Electricals

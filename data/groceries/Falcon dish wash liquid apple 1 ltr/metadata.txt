@@ -1,0 +1,3 @@
+product-name: Falcon dish wash liquid apple 1 ltr
+sku: SKU:P023934
+category: Groceries

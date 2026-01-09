@@ -1,0 +1,3 @@
+product-name: Eurolux Tindori Pendant 380mm White
+sku: SKU:P022893
+category: Lights

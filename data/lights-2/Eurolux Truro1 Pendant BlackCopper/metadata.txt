@@ -1,0 +1,3 @@
+product-name: Eurolux Truro1 Pendant Black/Copper
+sku: SKU:P022906
+category: Lights

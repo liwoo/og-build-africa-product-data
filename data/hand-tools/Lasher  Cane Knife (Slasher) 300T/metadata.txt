@@ -1,0 +1,3 @@
+product-name: Lasher  Cane Knife (Slasher) 300T
+sku: SKU:P014000
+category: Hand Tools

@@ -1,0 +1,3 @@
+product-name: LS 65 Cat 3 Std 70mm Body & 60mm Door
+sku: SKU:P000159
+category: Safes & Security

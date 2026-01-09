@@ -1,0 +1,3 @@
+product-name: Lego Stephanie’s Ballet Cube Friends 41670
+sku: SKU:P021330
+category: Toys

@@ -1,0 +1,3 @@
+product-name: Geepas Fan Stand Fan GF9488
+sku: SKU:P021012
+category: Appliances

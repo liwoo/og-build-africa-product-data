@@ -1,0 +1,3 @@
+product-name: Nova/Ampco welding socket 63 amps  C/W plug
+sku: SKU:P004365
+category: Electricals

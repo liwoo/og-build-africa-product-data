@@ -1,0 +1,3 @@
+product-name: Addis general surface roller 225mm
+sku: SKU:P013876
+category: Paint

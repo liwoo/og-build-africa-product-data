@@ -1,0 +1,3 @@
+product-name: Frozen 2 Labyrinth Junior
+sku: SKU:P021637
+category: Toys

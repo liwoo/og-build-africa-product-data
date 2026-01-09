@@ -1,0 +1,3 @@
+product-name: Tork Craft Maginetic Bit Holder 75mm Carded
+sku: SKU:P014572
+category: Hand Tools

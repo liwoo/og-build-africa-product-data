@@ -1,0 +1,3 @@
+product-name: Duram Wall Tech Deep Base 20L
+sku: SKU:P018471
+category: Paint

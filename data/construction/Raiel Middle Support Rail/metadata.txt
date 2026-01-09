@@ -1,0 +1,3 @@
+product-name: Raiel Middle Support Rail
+sku: SKU:P021798
+category: Construction

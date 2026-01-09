@@ -1,0 +1,3 @@
+product-name: Thomas & Friends Trackmaster
+sku: SKU:P021606
+category: Toys

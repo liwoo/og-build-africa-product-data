@@ -1,0 +1,3 @@
+product-name: Croxley 8mm Wax Crayon 12’s
+sku: SKU:P012656
+category: Stationery

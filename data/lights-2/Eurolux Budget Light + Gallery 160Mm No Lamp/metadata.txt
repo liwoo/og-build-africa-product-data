@@ -1,0 +1,3 @@
+product-name: Eurolux Budget Light + Gallery 160Mm No Lamp
+sku: SKU:P022099
+category: Lights

@@ -1,0 +1,3 @@
+product-name: Eureka Wood  Screw  – Countersunk – Steel – 5.0 x 40mm – 50 Qty
+sku: SKU:P005966
+category: Fasteners

@@ -1,0 +1,3 @@
+product-name: Tork Craft Hole Saw Bi-Metal  24mm
+sku: SKU:P014472
+category: Blades

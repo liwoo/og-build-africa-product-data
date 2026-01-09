@@ -1,0 +1,3 @@
+product-name: Kaufmann Claw Hammer Steel Solid Shaft 450g
+sku: SKU:P000274
+category: Hand Tools

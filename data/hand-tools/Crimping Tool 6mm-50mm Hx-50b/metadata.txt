@@ -1,0 +1,3 @@
+product-name: Crimping Tool 6mm-50mm Hx-50b
+sku: SKU:P003252
+category: Hand Tools

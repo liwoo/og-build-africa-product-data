@@ -1,0 +1,3 @@
+product-name: Bosch Circular Saw – Solo – Cordless – Gks 18V-57
+sku: SKU:P015741
+category: Power Tools

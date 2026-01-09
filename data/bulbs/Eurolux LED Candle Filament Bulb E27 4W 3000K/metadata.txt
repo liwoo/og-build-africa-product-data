@@ -1,0 +1,3 @@
+product-name: Eurolux LED Candle Filament Bulb E27 4W 3000K
+sku: SKU:P022162
+category: Electricals

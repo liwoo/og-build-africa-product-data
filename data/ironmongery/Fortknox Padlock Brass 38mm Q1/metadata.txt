@@ -1,0 +1,3 @@
+product-name: Fortknox Padlock Brass 38mm Q:1
+sku: SKU:P005480
+category: Ironmongery

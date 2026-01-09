@@ -1,0 +1,3 @@
+product-name: Eurolux Colmar Pendant 250mm Clear Glass
+sku: SKU:P022907
+category: Lights

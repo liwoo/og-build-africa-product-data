@@ -1,0 +1,3 @@
+product-name: Lasher Shovel Round Nose Mb2 Mhss
+sku: SKU:P014015
+category: Hand Tools

@@ -1,0 +1,3 @@
+product-name: Eureka Wood  Screw  – Countersunk – Steel – 3.5 x 13mm – 50 Qty
+sku: SKU:P005948
+category: Fasteners

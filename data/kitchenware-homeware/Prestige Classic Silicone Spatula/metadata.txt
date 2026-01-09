@@ -1,0 +1,3 @@
+product-name: Prestige Classic Silicone Spatula
+sku: SKU:P009552
+category: Homeware

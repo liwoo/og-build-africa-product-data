@@ -1,0 +1,3 @@
+product-name: Herschell Clean Up – 5 Litres
+sku: SKU:P013313
+category: Automotives

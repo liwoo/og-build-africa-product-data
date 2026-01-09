@@ -1,0 +1,3 @@
+product-name: Hp Printer Mfp 135w
+sku: SKU:P021822
+category: Computers & Printers

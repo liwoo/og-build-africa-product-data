@@ -1,0 +1,3 @@
+product-name: Tork Craft Hole Saw Bi-Metal 111mm
+sku: SKU:P014463
+category: Blades

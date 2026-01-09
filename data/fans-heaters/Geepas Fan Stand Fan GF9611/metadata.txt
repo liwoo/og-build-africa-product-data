@@ -1,0 +1,3 @@
+product-name: Geepas Fan Stand Fan GF9611
+sku: SKU:P021010
+category: Appliances

@@ -1,0 +1,3 @@
+product-name: Kaufmann Utility Knife Retractable Blade
+sku: SKU:P000523
+category: Blades

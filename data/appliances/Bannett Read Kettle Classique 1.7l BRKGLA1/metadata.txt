@@ -1,0 +1,3 @@
+product-name: Bannett Read Kettle Classique 1.7l BRKGLA1
+sku: SKU:P015608
+category: Appliances

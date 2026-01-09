@@ -1,0 +1,3 @@
+product-name: Geepas Fan Rechargable GF-9385
+sku: SKU:P022261
+category: Appliances

@@ -1,0 +1,3 @@
+product-name: Addis  Roof  Fixer – 140mm
+sku: SKU:P023847
+category: Paint

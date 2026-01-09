@@ -1,0 +1,3 @@
+product-name: Superzings Kaboom Trap
+sku: SKU:P021656
+category: Others

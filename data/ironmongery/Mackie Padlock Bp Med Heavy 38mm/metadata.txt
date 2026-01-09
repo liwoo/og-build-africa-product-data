@@ -1,0 +1,3 @@
+product-name: Mackie Padlock Bp Med Heavy 38mm
+sku: SKU:P007168
+category: Ironmongery

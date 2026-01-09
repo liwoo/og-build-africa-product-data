@@ -1,0 +1,3 @@
+product-name: Eurolux LED Strip DIY Kit 5M 7.2W/M Cw Ip65
+sku: SKU:P022156
+category: Electricals

@@ -1,0 +1,3 @@
+product-name: Crimping Tool Yqk240
+sku: SKU:P003261
+category: Hand Tools

@@ -1,0 +1,3 @@
+product-name: Wibre voltage tester
+sku: SKU:P004332
+category: Electricals

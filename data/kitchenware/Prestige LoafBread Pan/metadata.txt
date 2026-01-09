@@ -1,0 +1,3 @@
+product-name: Prestige Loaf/Bread Pan
+sku: SKU:P016515
+category: Kitchenware

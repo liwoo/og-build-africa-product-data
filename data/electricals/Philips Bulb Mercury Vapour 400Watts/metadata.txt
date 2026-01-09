@@ -1,0 +1,3 @@
+product-name: Philips Bulb Mercury Vapour 400Watts
+sku: SKU:P002476
+category: Electricals

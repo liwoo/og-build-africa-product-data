@@ -1,0 +1,3 @@
+product-name: Ruwag Blind Rivet – 3.2 x 18mm – 25 Qty
+sku: SKU:P010208
+category: Fasteners

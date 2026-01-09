@@ -1,0 +1,3 @@
+product-name: Lego Medium Creative Brick Box
+sku: SKU:P001733
+category: Toys

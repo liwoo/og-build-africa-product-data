@@ -1,0 +1,3 @@
+product-name: GAV Hose Adaptor 3/8 M x 14mm
+sku: SKU:P018842
+category: Pneumatics

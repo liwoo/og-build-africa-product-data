@@ -1,0 +1,3 @@
+product-name: Tork Craft  Impact Socket 14mm1/2 Drive 6 Point
+sku: SKU:P014053
+category: Hand Tools

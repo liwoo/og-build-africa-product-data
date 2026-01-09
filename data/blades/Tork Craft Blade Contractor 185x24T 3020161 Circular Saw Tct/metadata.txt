@@ -1,0 +1,3 @@
+product-name: Tork Craft Blade Contractor 185x24T 30/20/16/1 Circular Saw Tct
+sku: SKU:P014135
+category: Blades

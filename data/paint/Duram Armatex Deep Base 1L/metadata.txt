@@ -1,0 +1,3 @@
+product-name: Duram Armatex Deep Base 1L
+sku: SKU:P018145
+category: Paint

@@ -1,0 +1,3 @@
+product-name: Stingry Nexus Full Set (Blue)
+sku: SKU:P013128
+category: Automotives

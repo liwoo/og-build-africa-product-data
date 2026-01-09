@@ -1,0 +1,3 @@
+product-name: Bannett Read Hairdryer 2600W
+sku: SKU:P015619
+category: Appliances

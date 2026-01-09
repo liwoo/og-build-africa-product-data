@@ -1,0 +1,3 @@
+product-name: Addis Everyday Broom
+sku: SKU:P013856
+category: Plasticware

@@ -1,0 +1,3 @@
+product-name: Lb Garage Lock L&B R06
+sku: SKU:P001019
+category: Ironmongery

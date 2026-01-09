@@ -1,0 +1,3 @@
+product-name: Av Electronics Headphones – Blue
+sku: SKU:P021674
+category: Appliances

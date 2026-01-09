@@ -1,0 +1,3 @@
+product-name: Catering bowls 10pack
+sku: SKU:P001653
+category: Homeware

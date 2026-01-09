@@ -1,0 +1,3 @@
+product-name: C&S Motor Protection Breaker 11-17amps Tcms-32S17
+sku: SKU:P002805
+category: Electricals

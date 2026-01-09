@@ -1,0 +1,3 @@
+product-name: Goldair Heater Fan Heater 117A
+sku: SKU:P008972
+category: Fans & Heaters

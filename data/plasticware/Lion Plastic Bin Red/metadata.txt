@@ -1,0 +1,3 @@
+product-name: Lion Plastic Bin Red
+sku: SKU:P016479
+category: Homeware

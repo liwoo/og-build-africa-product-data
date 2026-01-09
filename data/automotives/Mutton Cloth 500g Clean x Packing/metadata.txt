@@ -1,0 +1,3 @@
+product-name: Mutton Cloth 500g Clean x Packing
+sku: SKU:P023064
+category: Automotives

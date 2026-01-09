@@ -1,0 +1,3 @@
+product-name: Sanstik Adhesive Sealant
+sku: SKU:P016940
+category: Sealant

@@ -1,0 +1,3 @@
+product-name: Tork Craft Clamp German F-Type 50x150mm
+sku: SKU:P014206
+category: Hand Tools

@@ -1,0 +1,3 @@
+product-name: Eurolux Swan 1-Light Spot Round White & Chrome
+sku: SKU:P022195
+category: Lights

@@ -1,0 +1,3 @@
+product-name: Westhomes welding socket 16a 4Pin m+f wall
+sku: SKU:P004358
+category: Electricals

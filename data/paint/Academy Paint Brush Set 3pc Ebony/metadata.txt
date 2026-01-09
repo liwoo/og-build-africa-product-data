@@ -1,0 +1,3 @@
+product-name: Academy Paint Brush Set 3pc Ebony
+sku: SKU:P001422
+category: Paint

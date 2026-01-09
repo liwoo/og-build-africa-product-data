@@ -1,0 +1,3 @@
+product-name: Silly Slippeez Zebra S
+sku: SKU:P022662
+category: Toys

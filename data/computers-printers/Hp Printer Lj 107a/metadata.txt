@@ -1,0 +1,3 @@
+product-name: Hp Printer Lj 107a
+sku: SKU:P021820
+category: Computers & Printers

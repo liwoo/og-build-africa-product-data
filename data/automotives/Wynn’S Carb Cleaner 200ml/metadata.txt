@@ -1,0 +1,3 @@
+product-name: Wynn’S Carb Cleaner 200ml
+sku: SKU:P015300
+category: Automotives

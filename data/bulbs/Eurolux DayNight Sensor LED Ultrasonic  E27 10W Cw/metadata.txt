@@ -1,0 +1,3 @@
+product-name: Eurolux Day/Night Sensor LED Ultrasonic  E27 10W Cw
+sku: SKU:P022166
+category: Electricals

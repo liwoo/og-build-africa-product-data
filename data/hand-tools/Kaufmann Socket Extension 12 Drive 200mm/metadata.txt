@@ -1,0 +1,3 @@
+product-name: Kaufmann Socket Extension 1/2 Drive 200mm
+sku: SKU:P000435
+category: Hand Tools

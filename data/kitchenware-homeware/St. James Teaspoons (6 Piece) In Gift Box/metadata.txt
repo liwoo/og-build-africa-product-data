@@ -1,0 +1,3 @@
+product-name: St. James Teaspoons (6 Piece) In Gift Box
+sku: SKU:P006985
+category: Homeware

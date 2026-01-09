@@ -1,0 +1,3 @@
+product-name: Advanced Valve – Temp & Relief – Fi 20mm – 400Kpa
+sku: SKU:P018614
+category: Pneumatics

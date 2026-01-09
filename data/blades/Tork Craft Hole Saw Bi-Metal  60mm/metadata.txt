@@ -1,0 +1,3 @@
+product-name: Tork Craft Hole Saw Bi-Metal  60mm
+sku: SKU:P014486
+category: Blades

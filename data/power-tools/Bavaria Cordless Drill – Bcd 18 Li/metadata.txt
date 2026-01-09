@@ -1,0 +1,3 @@
+product-name: Bavaria Cordless Drill – Bcd 18 Li
+sku: SKU:P017144
+category: Power Tools

@@ -1,0 +1,3 @@
+product-name: Fisher Price – Lion Piano
+sku: SKU:P021631
+category: Toys

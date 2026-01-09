@@ -1,0 +1,3 @@
+product-name: Bosch Jigsaw – Gst 650
+sku: SKU:P015736
+category: Power Tools

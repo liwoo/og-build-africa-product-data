@@ -1,0 +1,3 @@
+product-name: Sistema Sandwich Box – Coloured – 450ml
+sku: SKU:P020585
+category: Homeware

@@ -1,0 +1,3 @@
+product-name: Tork Craft Blade Contractor 160x60T 20/16 Circular Saw Tct
+sku: SKU:P014131
+category: Blades

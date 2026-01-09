@@ -1,0 +1,3 @@
+product-name: Monster Jam Dirt Dozers
+sku: SKU:P021561
+category: Toys

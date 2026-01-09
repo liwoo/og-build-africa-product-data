@@ -1,0 +1,3 @@
+product-name: Tork Craft Screwdriver Slotted 6 x 100mm
+sku: SKU:P014872
+category: Hand Tools

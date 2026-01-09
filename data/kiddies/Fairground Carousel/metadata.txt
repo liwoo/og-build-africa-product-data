@@ -1,0 +1,3 @@
+product-name: Fairground Carousel
+sku: SKU:P001750
+category: Toys

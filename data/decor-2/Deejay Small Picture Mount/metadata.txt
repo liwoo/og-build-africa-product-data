@@ -1,0 +1,3 @@
+product-name: Deejay Small Picture Mount
+sku: SKU:P002229
+category: Décor

@@ -1,0 +1,3 @@
+product-name: Handymans Mortar Cleaner 1l
+sku: SKU:P007274
+category: Paint

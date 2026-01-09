@@ -1,0 +1,3 @@
+product-name: Kaufmann Trowel 6 Groove Grano 150x70mm
+sku: SKU:P000490
+category: Hand Tools

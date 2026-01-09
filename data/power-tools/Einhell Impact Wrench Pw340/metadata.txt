@@ -1,0 +1,3 @@
+product-name: Einhell Impact Wrench Pw340
+sku: SKU:P017799
+category: Power Tools

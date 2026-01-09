@@ -1,0 +1,3 @@
+product-name: Lego Ferrari 488 Gte AF Corse #51 42125
+sku: SKU:P021343
+category: Toys

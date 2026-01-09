@@ -1,0 +1,3 @@
+product-name: Frozen 2 Snow Globe Surprise
+sku: SKU:P013461
+category: Toys

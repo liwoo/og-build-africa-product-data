@@ -1,0 +1,3 @@
+product-name: Tidar Axial Fan 92X92 220V
+sku: SKU:P002414
+category: Electricals

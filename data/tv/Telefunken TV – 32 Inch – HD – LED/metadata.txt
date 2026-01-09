@@ -1,0 +1,3 @@
+product-name: Telefunken TV – 32 Inch – HD – LED
+sku: SKU:P009066
+category: Appliances

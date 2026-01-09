@@ -1,0 +1,3 @@
+product-name: Addis cub pain br 125mm
+sku: SKU:P013835
+category: Paint

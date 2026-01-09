@@ -1,0 +1,3 @@
+product-name: Mutton Cloth 250g Clean x Packing
+sku: SKU:P023063
+category: Automotives

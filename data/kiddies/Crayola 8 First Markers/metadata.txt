@@ -1,0 +1,3 @@
+product-name: Crayola 8 First Markers
+sku: SKU:P008704
+category: Toys

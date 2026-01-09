@@ -1,0 +1,3 @@
+product-name: Colgate Sensitive 75ml – Pro-Relief
+sku: SKU:P019133
+category: Groceries

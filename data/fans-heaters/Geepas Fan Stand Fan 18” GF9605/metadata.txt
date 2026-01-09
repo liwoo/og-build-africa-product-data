@@ -1,0 +1,3 @@
+product-name: Geepas Fan Stand Fan 18” GF9605
+sku: SKU:P021013
+category: Appliances

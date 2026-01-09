@@ -1,0 +1,3 @@
+product-name: Infini Fun Sensory Light House
+sku: SKU:P021645
+category: Toys

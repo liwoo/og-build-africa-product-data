@@ -1,0 +1,3 @@
+product-name: Nova 08 Novastrip – 5  Litre
+sku: SKU:P009762
+category: Paint

@@ -1,0 +1,3 @@
+product-name: Duplo Farm Tractor & Animal Care 10950
+sku: SKU:P021319
+category: Toys

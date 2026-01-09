@@ -1,0 +1,3 @@
+product-name: Bosch Percussion Drill – GSB13 RE
+sku: SKU:P011468
+category: Power Tools

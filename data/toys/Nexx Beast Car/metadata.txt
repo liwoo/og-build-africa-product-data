@@ -1,0 +1,3 @@
+product-name: Nexx Beast Car
+sku: SKU:P023448
+category: Toys

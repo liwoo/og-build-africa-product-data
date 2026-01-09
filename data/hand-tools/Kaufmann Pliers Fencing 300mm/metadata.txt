@@ -1,0 +1,3 @@
+product-name: Kaufmann Pliers Fencing 300mm
+sku: SKU:P000342
+category: Hand Tools

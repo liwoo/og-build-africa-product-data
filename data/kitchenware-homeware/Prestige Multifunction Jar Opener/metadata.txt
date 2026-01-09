@@ -1,0 +1,3 @@
+product-name: Prestige Multifunction Jar Opener
+sku: SKU:P009510
+category: Homeware

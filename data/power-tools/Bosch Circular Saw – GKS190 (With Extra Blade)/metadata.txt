@@ -1,0 +1,3 @@
+product-name: Bosch Circular Saw – GKS190 (With Extra Blade)
+sku: SKU:P011466
+category: Power Tools

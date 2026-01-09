@@ -1,0 +1,3 @@
+product-name: Motor Quip Tyre Deflator & Gauge 4X4
+sku: SKU:P008108
+category: Automotives

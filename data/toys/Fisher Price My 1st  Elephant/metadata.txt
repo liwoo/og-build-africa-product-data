@@ -1,0 +1,3 @@
+product-name: Fisher Price My 1st  Elephant
+sku: SKU:P021634
+category: Toys

@@ -1,0 +1,3 @@
+product-name: Prestige Pot & Pan Strainer
+sku: SKU:P009535
+category: Homeware

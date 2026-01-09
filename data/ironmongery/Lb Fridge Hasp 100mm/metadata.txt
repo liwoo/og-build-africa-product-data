@@ -1,0 +1,3 @@
+product-name: Lb Fridge Hasp 100mm
+sku: SKU:P001001
+category: Ironmongery

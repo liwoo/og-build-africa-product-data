@@ -1,0 +1,3 @@
+product-name: Carcassonne Board game (New Edition )
+sku: SKU:P021412
+category: Toys

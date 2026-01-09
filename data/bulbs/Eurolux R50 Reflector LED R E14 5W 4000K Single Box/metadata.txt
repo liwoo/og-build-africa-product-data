@@ -1,0 +1,3 @@
+product-name: Eurolux R50 Reflector LED R E14 5W 4000K Single Box
+sku: SKU:P022133
+category: Electricals

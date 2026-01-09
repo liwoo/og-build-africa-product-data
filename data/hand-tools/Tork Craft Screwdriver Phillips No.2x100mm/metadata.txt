@@ -1,0 +1,3 @@
+product-name: Tork Craft Screwdriver Phillips No.2x100mm
+sku: SKU:P014857
+category: Hand Tools

@@ -1,0 +1,3 @@
+product-name: Prestige Pizza Cutter – 9cm
+sku: SKU:P009537
+category: Homeware

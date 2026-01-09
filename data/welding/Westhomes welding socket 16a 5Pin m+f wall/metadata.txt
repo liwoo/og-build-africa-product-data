@@ -1,0 +1,3 @@
+product-name: Westhomes welding socket 16a 5Pin m+f wall
+sku: SKU:P004359
+category: Welding

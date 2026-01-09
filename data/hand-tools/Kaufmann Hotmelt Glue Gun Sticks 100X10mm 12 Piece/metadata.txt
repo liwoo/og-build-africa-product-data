@@ -1,0 +1,3 @@
+product-name: Kaufmann Hotmelt Glue Gun Sticks 100X10mm 12 Piece
+sku: SKU:P000310
+category: Hand Tools

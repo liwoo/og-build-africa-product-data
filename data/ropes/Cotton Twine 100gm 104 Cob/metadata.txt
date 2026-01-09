@@ -1,0 +1,3 @@
+product-name: Cotton Twine 100gm 104 Cob
+sku: SKU:P012646
+category: Ropes & Chains

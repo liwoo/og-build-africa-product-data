@@ -1,0 +1,3 @@
+product-name: GAV Reducing Socket 1/8 x 3/8 F/F
+sku: SKU:P018839
+category: Pneumatics

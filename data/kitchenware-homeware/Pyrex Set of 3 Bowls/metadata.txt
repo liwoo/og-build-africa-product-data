@@ -1,0 +1,3 @@
+product-name: Pyrex Set of 3 Bowls
+sku: SKU:P022745
+category: Homeware

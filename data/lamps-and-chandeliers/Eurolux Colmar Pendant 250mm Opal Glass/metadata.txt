@@ -1,0 +1,3 @@
+product-name: Eurolux Colmar Pendant 250mm Opal Glass
+sku: SKU:P022908
+category: Lights

@@ -1,0 +1,3 @@
+product-name: Economax Lockset 5L
+sku: SKU:P000845
+category: Ironmongery

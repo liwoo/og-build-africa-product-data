@@ -1,0 +1,3 @@
+product-name: GAV Nozzle Kit For 162A/B/C/Ds/Ap 2.2mm
+sku: SKU:P020645
+category: Pneumatics

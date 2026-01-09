@@ -1,0 +1,3 @@
+product-name: Boom Powder Pouch 500gm
+sku: SKU:P023288
+category: Groceies

@@ -1,0 +1,3 @@
+product-name: Genkem Magic Wood 50 gms
+sku: SKU:P009737
+category: Adhesives

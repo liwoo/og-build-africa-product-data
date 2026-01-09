@@ -1,0 +1,3 @@
+product-name: Geepas Air Cooler GAC16016
+sku: SKU:P023045
+category: Fans & Heaters

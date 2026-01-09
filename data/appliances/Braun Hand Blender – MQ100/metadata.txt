@@ -1,0 +1,3 @@
+product-name: Braun Hand Blender – MQ100
+sku: SKU:P002252
+category: Appliances

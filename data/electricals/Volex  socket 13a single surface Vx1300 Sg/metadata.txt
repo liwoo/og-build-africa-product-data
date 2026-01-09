@@ -1,0 +1,3 @@
+product-name: Volex  socket 13a single surface Vx1300 Sg
+sku: SKU:P022073
+category: Electricals

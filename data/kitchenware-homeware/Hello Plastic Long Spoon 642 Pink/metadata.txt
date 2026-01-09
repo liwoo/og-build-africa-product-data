@@ -1,0 +1,3 @@
+product-name: Hello Plastic Long Spoon 642 Pink
+sku: SKU:P006654
+category: Homeware

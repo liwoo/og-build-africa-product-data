@@ -1,0 +1,3 @@
+product-name: Prestige Bottle Stopper
+sku: SKU:P009479
+category: Homeware

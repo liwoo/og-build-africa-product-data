@@ -1,0 +1,3 @@
+product-name: Barnes Gate Homestead 1200mm x 3600mm Double Leaf  Easy Product
+sku: SKU:P001306
+category: Construction

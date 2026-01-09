@@ -1,0 +1,3 @@
+product-name: Toy Story Friction Buzz Space Skater
+sku: SKU:P021664
+category: Toys

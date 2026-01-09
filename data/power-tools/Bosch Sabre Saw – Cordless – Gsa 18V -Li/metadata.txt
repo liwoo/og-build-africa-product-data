@@ -1,0 +1,3 @@
+product-name: Bosch Sabre Saw – Cordless – Gsa 18V -Li
+sku: SKU:P015667
+category: Power Tools

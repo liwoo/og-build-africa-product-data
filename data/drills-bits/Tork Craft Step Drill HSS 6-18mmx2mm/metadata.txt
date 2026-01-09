@@ -1,0 +1,3 @@
+product-name: Tork Craft Step Drill HSS 6-18mmx2mm
+sku: SKU:P015011
+category: Drills & Bits

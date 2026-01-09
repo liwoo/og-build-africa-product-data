@@ -1,0 +1,3 @@
+product-name: Tork Craft Step Drill HSS 5-35mmx2-3mm
+sku: SKU:P015010
+category: Drills & Bits

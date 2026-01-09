@@ -1,0 +1,3 @@
+product-name: Tork Craft Mandrel 3/8 Hex 14mm – 30mm
+sku: SKU:P014574
+category: Fasteners

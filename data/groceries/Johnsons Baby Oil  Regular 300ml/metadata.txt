@@ -1,0 +1,3 @@
+product-name: Johnsons Baby Oil  Regular 300ml
+sku: SKU:P019210
+category: Groceries

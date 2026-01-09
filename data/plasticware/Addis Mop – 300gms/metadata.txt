@@ -1,0 +1,3 @@
+product-name: Addis Mop – 300gms
+sku: SKU:P013902
+category: Plasticware

@@ -1,0 +1,3 @@
+product-name: Duram Nu Glo Brown 5L
+sku: SKU:P018157
+category: Paint

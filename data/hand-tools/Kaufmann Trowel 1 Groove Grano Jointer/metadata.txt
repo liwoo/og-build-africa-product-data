@@ -1,0 +1,3 @@
+product-name: Kaufmann Trowel 1 Groove Grano Jointer
+sku: SKU:P000489
+category: Hand Tools

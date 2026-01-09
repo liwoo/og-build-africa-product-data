@@ -1,0 +1,3 @@
+product-name: Eurolux Stellato1 Pendant 405mm Maple
+sku: SKU:P022894
+category: Lights

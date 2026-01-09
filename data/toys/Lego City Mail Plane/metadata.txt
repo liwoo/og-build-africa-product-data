@@ -1,0 +1,3 @@
+product-name: Lego City Mail Plane
+sku: SKU:P001537
+category: Toys

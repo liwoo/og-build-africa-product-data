@@ -1,0 +1,3 @@
+product-name: Enamelware Tea Pot – 2.5 Litres
+sku: SKU:P012456
+category: Homeware

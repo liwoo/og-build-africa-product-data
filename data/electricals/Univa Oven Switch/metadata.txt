@@ -1,0 +1,3 @@
+product-name: Univa Oven Switch
+sku: SKU:P015600
+category: Electricals

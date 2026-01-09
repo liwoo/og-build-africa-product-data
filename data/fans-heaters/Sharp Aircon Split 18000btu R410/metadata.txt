@@ -1,0 +1,3 @@
+product-name: Sharp Aircon Split 18000btu R410
+sku: SKU:P017158
+category: Fans & Heaters

@@ -1,0 +1,3 @@
+product-name: Einhell Angle Grinder – Ag115/750
+sku: SKU:P017779
+category: Power Tools

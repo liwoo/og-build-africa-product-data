@@ -1,0 +1,3 @@
+product-name: O2 Traditional Bread Pan (Small)
+sku: SKU:P006546
+category: Homeware

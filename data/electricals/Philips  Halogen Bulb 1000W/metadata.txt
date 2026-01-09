@@ -1,0 +1,3 @@
+product-name: Philips  Halogen Bulb 1000W
+sku: SKU:P002456
+category: Electricals

@@ -1,0 +1,3 @@
+product-name: Tork Craft Glass & Tile Drill  8mm
+sku: SKU:P014403
+category: Drills & Bits
